@@ -16,8 +16,8 @@ Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplica�
 | **2020** | [TCC de Engenharia Elétrica, PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais de seis ramos, atendidas por pelo menos seis distribuidoras. Quatro unidades apresentaram resultado favorável à Tarifa Branca. |
 | **Mar. 2026** | [Contribuição à CP 46/2025 da ANEEL](./consultation-cp46-2025.pt-BR.md) | Propostas sobre aderência tarifária, proteção na transição, três ciclos informativos e resposta efetiva do consumidor. |
 | **Nov. 2026** | [NT Conjunta nº 14/2026 da ANEEL](./regulatory-record.pt-BR.md) | Referências nominais à contribuição nos itens 127, 146 e 203, antes das duas notas independentes. |
-| **Nov. 2026** | *Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
-| **Dez. 2026** | *Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3 | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
+| **Nov. 2026** | [*Tarifa Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I (22/11)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
+| **Dez. 2026** | [*Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
 
 [TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Referências](./CITATION.md)
 
@@ -59,11 +59,14 @@ Os resultados reforçam a importância de comparar tarifas usando o perfil real 
 
 As Notas I e II foram concluídas antes da aprovação da Tarifa Hora Certa em **11 de dezembro de 2026**. Suas simulações utilizam os preços da Branca e as hipóteses regulatórias examinadas em cada data, servindo como referência para análise, não como recálculo das regras finais.
 
-## Acesso aos trabalhos
+## Trabalhos completos
 
-- [TCC de 2020 no repositório institucional da PUCRS](https://hdl.handle.net/10923/27902).
-- [Contribuição à CP 46/2025 e referências da ANEEL](./consultation-cp46-2025.pt-BR.md).
-- [Referências bibliográficas das Notas Técnicas I e II](./CITATION.md). Os PDFs integrais serão vinculados quando incorporados ao repositório.
+- [TCC de Engenharia Elétrica, PUCRS (2020)](https://hdl.handle.net/10923/27902)
+- [Contribuição técnica à CP 46/2025, março de 2026](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
+- [Nota Técnica I, versão de 22 de novembro de 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
+- [Nota Técnica II, revisão 3, 9 de dezembro de 2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+
+[Publicações e versões](./publications/README.md) · [Como citar](./CITATION.md)
 
 ## Material de pesquisa
 

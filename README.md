@@ -16,8 +16,8 @@ I have worked on these questions systematically since 2018, moving from commerci
 | **2020** | [Electrical Engineering final project, PUCRS](https://hdl.handle.net/10923/27902) | 12 commercial units across six business categories and at least six utilities. Four units had favorable results under the White tariff. |
 | **Mar 2026** | [Contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) | Individual billing information, tariff suitability, phased implementation and measured demand response. |
 | **Nov 2026** | [ANEEL Joint Technical Note 14/2026](./regulatory-record.pt-BR.md) | Names the author in items 127, 146 and 203 before the independent reports. |
-| **Nov 2026** | *Hora Certa e flexibilidade na baixa tensão* · Technical Note I | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
-| **Dec 2026** | *Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3 | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
+| **Nov 2026** | [*Tarifa Hora Certa e flexibilidade na baixa tensão* · Technical Note I (22 Nov)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
+| **Dec 2026** | [*Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
 
 [PUCRS publication](https://hdl.handle.net/10923/27902) · [ANEEL consultation contribution](./consultation-cp46-2025.md) · [References](./CITATION.md)
 
@@ -59,11 +59,14 @@ Tariff assessment starts with the consumer's load profile and the operational sc
 
 Technical Notes I and II preceded the **11 December 2026** approval of Tarifa Hora Certa. Their calculations use the White-tariff prices and regulatory assumptions considered at the time, rather than the final approved tariff rules.
 
-## Publications
+## Full-text publications
 
-- [2020 undergraduate research at PUCRS](https://hdl.handle.net/10923/27902).
-- [ANEEL CP 46/2025 submission and technical-note references](./consultation-cp46-2025.md).
-- [Full bibliographic records of Technical Notes I and II](./CITATION.md). The full report PDFs will be linked when uploaded to this repository.
+- [2020 undergraduate research, PUCRS](https://hdl.handle.net/10923/27902)
+- [Technical submission to ANEEL Public Consultation 46/2025 (March 2026)](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
+- [Technical Note I, version of 22 November 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
+- [Technical Note II, revision 3, 9 December 2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+
+[Publications and versions](./publications/README.md) · [Citation guide](./CITATION.md)
 
 ## Research material
 
