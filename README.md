@@ -1,0 +1,70 @@
+# Time-of-use tariffs and demand flexibility in Brazil
+
+**Felipe Figueiró** · Applied research in electrical engineering · 2018–present
+
+[Português](./README.pt-BR.md) · [Felipe Figueiró](https://github.com/engineer-insight) · [Methodology](./methodology.md) · [Sources](./sources.md)
+
+Tariff choice depends on how and when each consumer uses electricity. Some load profiles benefit from a time-of-use tariff without changing their routine. Others need to move consumption to different hours, while some remain better served by the Conventional tariff. At the distribution level, the timing and concentration of that shift can also change network peaks.
+
+I have worked on these questions systematically since 2018, moving from commercial-unit assessments to studies involving distributed generation, batteries, representative network curves and demand flexibility.
+
+## Research history
+
+| Year | Study | Scope |
+| --- | --- | --- |
+| **2018** | Systematic studies begin | Load profiles and tariff optimization for low-voltage consumers. |
+| **2020** | [Electrical Engineering final project, PUCRS](https://hdl.handle.net/10923/27902) | 12 commercial units across six business categories and at least six utilities. Four units had favorable results under the White tariff. |
+| **Mar 2026** | [Contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) | Individual billing information, tariff suitability, phased implementation and measured demand response. |
+| **Nov 2026** | [ANEEL Joint Technical Note 14/2026](./regulatory-record.pt-BR.md) | Names the author in items 127, 146 and 203 before the independent reports. |
+| **Nov 2026** | *Hora Certa e flexibilidade na baixa tensão* · Technical Note I | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
+| **Dec 2026** | *Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3 | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
+
+[PUCRS publication](https://hdl.handle.net/10923/27902) · [ANEEL consultation contribution](./consultation-cp46-2025.md) · [References](./CITATION.md)
+
+## Findings from the 2026 studies
+
+In Note II, I compared **499 consumer profiles** under Conventional and White tariffs, first keeping the original schedule and then shifting part of weekday peak-period consumption to off-peak hours. Each profile's annual energy remained constant.
+
+![Profiles with annual TE and TUSD charges at or below Conventional with 0%, 5%, 10%, 15% and 20% of weekday peak energy shifted.](./figures/tariff-scenarios-en.svg)
+
+| Weekday peak energy shifted | Profiles at or below Conventional cost |
+| --- | ---: |
+| 0% | 291 of 499 |
+| 5% | 321 of 499 |
+| 10% | 359 of 499 |
+| 15% | 387 of 499 |
+| 20% | 419 of 499 |
+
+With unchanged consumption timing, **291 profiles** had annual TE and TUSD charges at or below Conventional. That count rose to **387** when 15% of peak-period energy was shifted. The calculation uses equally weighted representative profiles, White-tariff prices, and excludes on-site generation, taxes and tariff flags in this main scenario.
+
+### Consumer savings and distribution-network peaks
+
+The network results varied with the hour and duration of the shifted load. Across **99 representative network curves**, moving 20% of peak-period energy into a two-hour window produced **37 curves** above their original maximum at midday, compared with **67** at the start of nighttime off-peak.
+
+When the same energy was concentrated into **30 minutes**, those counts increased to **93** and **91**, respectively. The return period matters as much as the selected time band.
+
+![Network curves exceeding their original maximum after shifting 20% of weekday peak energy. Two-hour, one-hour and 30-minute return windows, Technical Note II (2026).](./figures/network-peak-sensitivity-en.svg)
+
+Note I illustrates the issue with a pump. Moving its load to midday or nighttime saves the same R$ 11.37 per working day, yet the illustrative circuit reaches **33 kW at midday** or **38 kW at night**, compared with **35 kW** in the original routine.
+
+## Research and regulatory participation
+
+My [March 2026 contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) addressed customer-specific tariff outcomes, information before automatic enrolment and measured response. In November 2026, ANEEL's Joint Technical Note 14/2026 cited the contribution in **items 127, 146 and 203**. Item 203 reproduces part of the proposal for individualized billing information. The December decision introduced at least three information-only billing cycles ahead of the tariff change.
+
+[Regulatory record and original ANEEL references](./regulatory-record.pt-BR.md)
+
+## Uses of the research
+
+Tariff assessment starts with the consumer's load profile and the operational scope for moving demand. Distribution-network assessment also needs the timing, duration and coincidence of that demand. For tariff modernization, individual billing information and measured response can help assess both outcomes.
+
+Technical Notes I and II preceded the **11 December 2026** approval of Tarifa Hora Certa. Their calculations use the White-tariff prices and regulatory assumptions considered at the time, rather than the final approved tariff rules.
+
+## Publications
+
+- [2020 undergraduate research at PUCRS](https://hdl.handle.net/10923/27902).
+- [ANEEL CP 46/2025 submission and technical-note references](./consultation-cp46-2025.md).
+- [Full bibliographic records of Technical Notes I and II](./CITATION.md). The full report PDFs will be linked when uploaded to this repository.
+
+## Research material
+
+[Methodology](./methodology.md) · [Data sources and dates](./sources.md) · [Regulatory record (Portuguese)](./regulatory-record.pt-BR.md) · [Citation details](./CITATION.md)
