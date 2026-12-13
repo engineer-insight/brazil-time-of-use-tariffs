@@ -10,19 +10,19 @@ Figueiró, Felipe Alves. *Análise da curva de carga para otimização tarifári
 
 [Registro permanente da PUCRS](https://hdl.handle.net/10923/27902). O texto integral pode ser acessado pelo repositório institucional.
 
-**2026 · Contribuição à CP 46/2025 da ANEEL**
+**2026 · [Contribuição à CP 46/2025 da ANEEL](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)**
 
 Figueiró, Felipe. *Contribuição à Consulta Pública nº 46/2025: Modernização das Tarifas de Distribuição – Ciclo 1, Aplicação automática da tarifa horária na baixa tensão*. **8 de março de 2026**, 20 páginas. Processo **48500.034060/2025-88**. [Síntese da contribuição](./consultation-cp46-2025.pt-BR.md) e [registro de análise pela ANEEL](./regulatory-record.pt-BR.md).
 
-**2026 · Nota Técnica I**
+**2026 · [Nota Técnica I, versão disponibilizada de 22/11](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, Felipe. *Hora Certa e flexibilidade na baixa tensão*. Nota técnica independente, **25 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento.
+Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, **22 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento. Há uma versão posterior datada de **25/11/2026**, citada no histórico da pesquisa; o PDF aqui disponibilizado é a edição de **22/11/2026**.
 
-**2026 · Nota Técnica II**
+**2026 · [Nota Técnica II](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 
 Figueiró, Felipe. *Hora Certa e participação da baixa tensão: sinal tarifário, horário de reposição e efeitos sobre a rede*. Nota técnica independente, **9 de dezembro de 2026**, revisão 3, 15 páginas. Perfis de consumidores, redes-tipo e sensibilidades de horário e duração da resposta.
 
-O GitHub reúne a apresentação e os métodos selecionados desses trabalhos; os PDFs integrais das duas notas de 2026 podem ser solicitados ao autor.
+Os três documentos de 2026 estão disponíveis em PDF na pasta [publications](./publications/README.md).
 
 ## Bases de dados e documentos
 
