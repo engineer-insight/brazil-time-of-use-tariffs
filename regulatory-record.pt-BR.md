@@ -1,6 +1,6 @@
 # Participação regulatória na modernização tarifária
 
-[Pesquisa](./README.pt-BR.md) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Fontes](./sources.md)
+[Pesquisa](./README.pt-BR.md) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Documento original em PDF](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Fontes](./sources.md)
 
 Em **8 de março de 2026**, apresentei uma contribuição técnica individual à **Consulta Pública ANEEL nº 46/2025**, processo **48500.034060/2025-88**, sobre a aplicação automática da tarifa horária na baixa tensão.
 
@@ -24,4 +24,4 @@ A Diretoria Colegiada aprovou a Tarifa Hora Certa em **11/12/2026**. O desenho a
 
 [Regulamentação aprovada — notícia oficial da ANEEL, 11/12/2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
 
-A Nota Conjunta da ANEEL é anterior às **Notas Técnicas independentes I (25/11/2026) e II (09/12/2026)**. A contribuição, as notas posteriores e a decisão formam uma linha de pesquisa e participação documentada, cada uma em seu momento.
+A Nota Conjunta da ANEEL é anterior às **Notas Técnicas independentes I ([versão de 22/11/2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf), posteriormente revista em 25/11) e II ([09/12/2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf))**. A contribuição, as notas posteriores e a decisão formam uma linha de pesquisa e participação documentada, cada uma em seu momento.

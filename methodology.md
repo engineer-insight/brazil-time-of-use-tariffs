@@ -8,9 +8,9 @@ The 2020 and 2026 studies address related questions using different datasets. Th
 
 **PUCRS final project (2020).** Tariff assessment of 12 commercial units in six business categories, located in southern and southeastern Brazil and served by at least six distribution utilities. [Institutional record](https://hdl.handle.net/10923/27902).
 
-**Technical Note I (25 Nov 2026).** Twelve B3 commercial curves for Energisa Minas Rio, normalized to **12,000 kWh/year**. Tariffs from **22 June 2026 to 21 June 2027**, with **15% of weekday peak-period energy** moved to 12:00–15:00. Includes distributed-generation, battery and illustrative circuit scenarios.
+**[Technical Note I (22 Nov 2026 version)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).** Twelve B3 commercial curves for Energisa Minas Rio, normalized to **12,000 kWh/year**. Tariffs from **22 June 2026 to 21 June 2027**, with **15% of weekday peak-period energy** moved to 12:00–15:00. Includes distributed-generation, battery and illustrative circuit scenarios.
 
-**Technical Note II (9 Dec 2026, revision 3).** **499 representative CTR load profiles** across 12 concessions: **103 B1, 100 B2 and 296 B3**. B1 and B2 use **600 kWh/month** and B3 uses **1,000 kWh/month**. Profiles carry equal weights in the main comparison.
+**[Technical Note II (9 Dec 2026, revision 3)](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf).** **499 representative CTR load profiles** across 12 concessions: **103 B1, 100 B2 and 296 B3**. B1 and B2 use **600 kWh/month** and B3 uses **1,000 kWh/month**. Profiles carry equal weights in the main comparison.
 
 ## Tariff calculations
 

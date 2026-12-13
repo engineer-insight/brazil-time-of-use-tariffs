@@ -8,9 +8,9 @@ As análises de 2020 e 2026 tratam de um mesmo problema, mas empregam bases e ob
 
 **TCC, PUCRS (2020).** Avaliação tarifária de 12 unidades comerciais de seis ramos de atividade, localizadas nas regiões Sul e Sudeste e atendidas por pelo menos seis distribuidoras. O trabalho original está no [repositório institucional](https://hdl.handle.net/10923/27902).
 
-**Nota I (25/11/2026).** Doze curvas comerciais B3 da Energisa Minas Rio, normalizadas para **12.000 kWh/ano**. Foram utilizadas tarifas de aplicação do ciclo **22/06/2026 a 21/06/2027**, com simulação do deslocamento de **15% da energia da ponta dos dias úteis** para 12h–15h. A nota inclui cenários de GD, armazenamento e um circuito ilustrativo.
+**[Nota I, versão de 22/11/2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).** Doze curvas comerciais B3 da Energisa Minas Rio, normalizadas para **12.000 kWh/ano**. Foram utilizadas tarifas de aplicação do ciclo **22/06/2026 a 21/06/2027**, com simulação do deslocamento de **15% da energia da ponta dos dias úteis** para 12h–15h. A nota inclui cenários de GD, armazenamento e um circuito ilustrativo.
 
-**Nota II (09/12/2026, revisão 3).** O estudo principal reúne **499 perfis CTR**, distribuídos entre **103 B1, 100 B2 e 296 B3**, de 12 concessões. Os perfis B1 e B2 foram normalizados para **600 kWh/mês**, e os B3 para **1.000 kWh/mês**. Cada perfil recebe o mesmo peso na contagem.
+**[Nota II (09/12/2026, revisão 3)](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf).** O estudo principal reúne **499 perfis CTR**, distribuídos entre **103 B1, 100 B2 e 296 B3**, de 12 concessões. Os perfis B1 e B2 foram normalizados para **600 kWh/mês**, e os B3 para **1.000 kWh/mês**. Cada perfil recebe o mesmo peso na contagem.
 
 ## Comparação tarifária
 
