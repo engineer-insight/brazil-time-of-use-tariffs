@@ -48,6 +48,12 @@ When the same energy was concentrated into **30 minutes**, those counts increase
 
 Note I illustrates the issue with a pump. Moving its load to midday or nighttime saves the same R$ 11.37 per working day, yet the illustrative circuit reaches **33 kW at midday** or **38 kW at night**, compared with **35 kW** in the original routine.
 
+### Connection to power-system research
+
+[Technical Note I (pages 11 and 14)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) includes an ONS-based chart showing changes in Brazil's residual load between 15:00 and 19:00. The note itself records the analysis's connection to an academic manuscript in development. This is an existing published link between low-voltage time-of-use pricing and power-system operation research.
+
+[Ongoing research on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md).
+
 ## Research and regulatory participation
 
 My [March 2026 contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) addressed customer-specific tariff outcomes, information before automatic enrolment and measured response. In November 2026, ANEEL's Joint Technical Note 14/2026 cited the contribution in **items 127, 146 and 203**. Item 203 reproduces part of the proposal for individualized billing information. The December decision introduced at least three information-only billing cycles ahead of the tariff change.

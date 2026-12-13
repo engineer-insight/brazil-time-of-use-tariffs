@@ -48,6 +48,12 @@ Ao concentrar essa energia em apenas 30 minutos, as contagens passaram a **93** 
 
 A Nota I apresenta um exemplo mais direto. Uma bomba deslocada da ponta para o meio-dia ou para a noite gera a mesma economia de R$ 11,37 por dia útil, mas a máxima do circuito ilustrativo fica em **33 kW ao meio-dia** e **38 kW à noite**, ante **35 kW** na operação original.
 
+### Conexão com a pesquisa sobre o SIN
+
+A [Nota Técnica I (páginas 11 e 14)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) inclui um gráfico elaborado com dados do ONS sobre a evolução da carga residual do SIN entre 15h e 19h. O próprio documento registra a ligação dessa análise com um manuscrito acadêmico em desenvolvimento. É uma conexão já publicada entre a tarifação horária na baixa tensão e o estudo da operação do sistema.
+
+[Pesquisa em andamento sobre operação e flexibilidade do SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md).
+
 ## Pesquisa e contribuição regulatória
 
 A contribuição à [CP 46/2025](./consultation-cp46-2025.pt-BR.md), apresentada em março de 2026, antecipou a discussão sobre adequação econômica por perfil de consumo, informação individual e medição de resposta. Em novembro, a ANEEL registrou a participação nos itens **127, 146 e 203** da sua Nota Técnica Conjunta nº 14/2026. O item 203 reproduz parte da proposta de diagnóstico individual. A decisão de dezembro incorporou contas informativas por pelo menos três ciclos, entre outros mecanismos da transição.
