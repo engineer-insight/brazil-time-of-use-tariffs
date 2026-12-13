@@ -26,11 +26,11 @@
 <text x="56" y="328" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">1 hora</text>
 <line x1="46" y1="394" x2="990" y2="394" stroke="#edf2f5"/>
 <text x="331" y="326" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Meio-dia</text>
-<rect x="348" y="305" width="440.8" height="27" rx="3" fill="#007B83"/>
-<text x="800.8" y="325" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">76</text>
+<rect x="348" y="305" width="359.6" height="27" rx="3" fill="#007B83"/>
+<text x="719.6" y="325" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">62</text>
 <text x="331" y="362" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Início noturno</text>
-<rect x="348" y="341" width="359.59999999999997" height="27" rx="3" fill="#234A70"/>
-<text x="719.5999999999999" y="361" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">62</text>
+<rect x="348" y="341" width="440.8" height="27" rx="3" fill="#234A70"/>
+<text x="800.8" y="361" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">76</text>
 <text x="56" y="464" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">30 min</text>
 <text x="331" y="462" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Meio-dia</text>
 <rect x="348" y="441" width="539.4" height="27" rx="3" fill="#007B83"/>
