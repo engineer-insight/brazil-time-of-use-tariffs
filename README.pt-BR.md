@@ -18,7 +18,7 @@ Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplica�
 | **Nov. 2026** | [NT Conjunta nº 14/2026 da ANEEL](./regulatory-record.pt-BR.md) | Referências nominais à contribuição nos itens 127, 146 e 203, antes das duas notas independentes. |
 | **Nov. 2026** | [*Tarifa Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I (22/11)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
 | **Dez. 2026** | [*Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
-| **Em elaboração** | *Policy note* (em revisão) | Consolidação das Notas Técnicas I e II e do contexto técnico-regulatório em um documento integrado, em preparação para envio. |
+| **Em revisão** | *Policy note* sobre tarifação horária na baixa tensão | Consolidação das Notas Técnicas I e II e do contexto técnico-regulatório, em trabalho desenvolvido com participação do Prof. Dr. Géremi Gilson Dranka. |
 
 [TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Referências](./CITATION.md)
 
@@ -68,7 +68,7 @@ As Notas I e II foram concluídas antes da aprovação da Tarifa Hora Certa em *
 
 ## Continuidade da pesquisa
 
-Uma *policy note* está em revisão para envio. O trabalho reúne as análises das Notas Técnicas I e II e o contexto técnico-regulatório em uma publicação mais integrada. As notas originais continuam disponíveis como registro das etapas anteriores. A *policy note* ainda não foi submetida ou publicada.
+Uma *policy note* está em desenvolvimento e revisão com participação do **Prof. Dr. Géremi Gilson Dranka**. O documento consolida as análises das Notas Técnicas I e II e seu contexto técnico-regulatório em uma publicação integrada, em preparação para envio. As notas originais permanecem disponíveis como registro das etapas anteriores. A *policy note* ainda não foi submetida nem publicada; a definição formal de autoria e a versão final serão registradas quando concluídas.
 
 ## Trabalhos completos
 

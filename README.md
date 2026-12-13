@@ -18,7 +18,7 @@ I have worked on these questions systematically since 2018, moving from commerci
 | **Nov 2026** | [ANEEL Joint Technical Note 14/2026](./regulatory-record.pt-BR.md) | Names the author in items 127, 146 and 203 before the independent reports. |
 | **Nov 2026** | [*Tarifa Hora Certa e flexibilidade na baixa tensão* · Technical Note I (22 Nov)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
 | **Dec 2026** | [*Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
-| **In preparation** | Policy note (draft under revision) | Bringing Technical Notes I and II and their technical and regulatory context into a consolidated document, being prepared for submission. |
+| **Under revision** | Policy note on time-of-use pricing in low-voltage electricity distribution | Integrates Technical Notes I and II and their technical and regulatory context, with participation from Prof. Dr. Géremi Gilson Dranka. |
 
 [PUCRS publication](https://hdl.handle.net/10923/27902) · [ANEEL consultation contribution](./consultation-cp46-2025.md) · [References](./CITATION.md)
 
@@ -68,7 +68,7 @@ Technical Notes I and II preceded the **11 December 2026** approval of Tarifa Ho
 
 ## Research continuation
 
-A policy note is being revised ahead of submission. It brings together the analyses from Technical Notes I and II and their technical and regulatory context in a more integrated publication. Both original notes remain available as records of the preceding research. The policy note has not yet been submitted or published.
+A policy note is being developed and revised with the participation of **Prof. Dr. Géremi Gilson Dranka**. It consolidates Technical Notes I and II and their technical and regulatory context into a single document being prepared for submission. Both original notes remain available as records of the earlier research. The policy note has not yet been submitted or published; its formal author list and final version will be recorded once settled.
 
 ## Full-text publications
 
