@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="618" viewBox="0 0 1040 618" role="img" aria-labelledby="title desc"><title id="title">Quando a energia é reposta, o pico também muda</title><desc id="desc">99 redes-tipo · 20% da energia de ponta deslocada · curvas acima da máxima original</desc>
+<rect width="1040" height="618" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="8" height="618" fill="#007B83"/>
+<text x="46" y="64" fill="#123047" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Quando a energia é reposta, o pico também muda</text>
+<text x="46" y="98" fill="#4d6170" font-family="Arial, Helvetica, sans-serif" font-size="16">99 redes-tipo · 20% da energia de ponta deslocada · curvas acima da máxima original</text>
+<line x1="46" y1="121" x2="995" y2="121" stroke="#dae5ec" stroke-width="1.4"/>
+<line x1="348" y1="148" x2="348" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray=""/>
+<text x="348" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">0</text>
+<line x1="493" y1="148" x2="493" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="493" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">25</text>
+<line x1="638" y1="148" x2="638" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="638" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">50</text>
+<line x1="783" y1="148" x2="783" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="783" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">75</text>
+<line x1="928" y1="148" x2="928" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="928" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">100</text>
+<text x="56" y="192" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">2 horas</text>
+<line x1="46" y1="258" x2="990" y2="258" stroke="#edf2f5"/>
+<text x="331" y="190" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Meio-dia</text>
+<rect x="348" y="169" width="214.6" height="27" rx="3" fill="#007B83"/>
+<text x="574.6" y="189" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">37</text>
+<text x="331" y="226" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Início noturno</text>
+<rect x="348" y="205" width="388.59999999999997" height="27" rx="3" fill="#234A70"/>
+<text x="748.5999999999999" y="225" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">67</text>
+<text x="56" y="328" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">1 hora</text>
+<line x1="46" y1="394" x2="990" y2="394" stroke="#edf2f5"/>
+<text x="331" y="326" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Meio-dia</text>
+<rect x="348" y="305" width="440.8" height="27" rx="3" fill="#007B83"/>
+<text x="800.8" y="325" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">76</text>
+<text x="331" y="362" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Início noturno</text>
+<rect x="348" y="341" width="359.59999999999997" height="27" rx="3" fill="#234A70"/>
+<text x="719.5999999999999" y="361" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">62</text>
+<text x="56" y="464" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">30 min</text>
+<text x="331" y="462" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Meio-dia</text>
+<rect x="348" y="441" width="539.4" height="27" rx="3" fill="#007B83"/>
+<text x="899.4" y="461" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">93</text>
+<text x="331" y="498" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Início noturno</text>
+<rect x="348" y="477" width="527.8" height="27" rx="3" fill="#234A70"/>
+<text x="887.8" y="497" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">91</text>
+<text x="348" y="587" fill="#294b60" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Número de curvas (de 99)</text>
+<text x="46" y="608" fill="#677b89" font-family="Arial, Helvetica, sans-serif" font-size="12">Fonte: Felipe Figueiró, Nota Técnica II (2026), revisão 3, p. 7. Simulações com curvas CTR/ANEEL.</text>
+</svg>
