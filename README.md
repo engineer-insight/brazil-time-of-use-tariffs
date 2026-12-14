@@ -59,3 +59,13 @@ The tariff research also connects to ongoing work on Brazil's interconnected pow
 ## Research documentation
 
 [Publications and versions](./publications/README.md) · [Methods and assumptions](./methodology.md) · [Source data and dates](./sources.md) · [Citation guide](./CITATION.md)
+
+---
+
+## Copyright and permitted use
+
+**Copyright © 2026 Felipe Figueiró. All rights reserved.**
+
+Public access to this repository does not grant permission to reproduce, redistribute, adapt or commercially exploit original materials for which Felipe Figueiró holds the rights without prior written authorization, except as permitted by applicable law, GitHub's Terms of Service or an express license applicable to a specific work. Academic citation with proper attribution is welcome. Third-party materials, public data and co-authored works remain subject to their respective rights and terms.
+
+[Full copyright notice (English and Portuguese)](./COPYRIGHT.md)

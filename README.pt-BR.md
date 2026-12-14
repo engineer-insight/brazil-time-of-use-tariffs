@@ -59,3 +59,13 @@ A pesquisa tarifária também se conecta aos estudos sobre a operação do SIN. 
 ## Documentação
 
 [Publicações e versões](./publications/README.md) · [Metodologia e premissas](./methodology.pt-BR.md) · [Bases e datas de referência](./sources.md) · [Como citar](./CITATION.md)
+
+---
+
+## Direitos autorais e condições de uso
+
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.**
+
+O acesso público a este repositório não concede autorização para reproduzir, redistribuir, adaptar ou explorar comercialmente os materiais originais cujos direitos pertençam a Felipe Figueiró sem autorização prévia e por escrito, ressalvados os usos permitidos pela legislação aplicável, pelos Termos de Serviço do GitHub ou por licença expressa aplicável a determinada obra. Citações acadêmicas com a devida atribuição são bem-vindas. Materiais de terceiros, dados públicos e obras em coautoria permanecem sujeitos aos respectivos direitos e condições.
+
+[Aviso completo de direitos autorais (português e inglês)](./COPYRIGHT.md)
