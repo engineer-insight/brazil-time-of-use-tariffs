@@ -1,5 +1,7 @@
 # Como citar | Citation
 
+**Felipe Figueiró** · [ORCID](https://orcid.org/0009-0004-5838-2555) · [Metadados bibliográficos / Citation metadata](./CITATION.cff)
+
 [Pesquisa](./README.pt-BR.md) · [Fontes](./sources.md)
 
 **TCC PUCRS · 2020**
@@ -19,3 +21,9 @@ Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baix
 Figueiró, F. (2026, 9 de dezembro). *Hora Certa e participação da baixa tensão: sinal tarifário, horário de reposição e efeitos sobre a rede*. Nota técnica independente, revisão 3, 15 p.
 
 Para citar resultados específicos das notas de 2026, consulte a versão integral correspondente. Este repositório mantém o histórico de pesquisas e os links às referências.
+
+## Repositório | Research index
+
+Figueiró, F. (s.d./n.d.). *Time-of-use tariffs, demand flexibility and distribution networks in Brazil* [Índice de pesquisa / Research index]. GitHub. https://github.com/engineer-insight/brazil-time-of-use-tariffs
+
+Ao citar resultados, utilize a publicação original correspondente. Para citar o índice, informe a data de acesso e, quando pertinente, o link permanente do commit consultado. / Cite individual publications for research findings. For the index, record the access date and, where relevant, the permanent link to the consulted commit.

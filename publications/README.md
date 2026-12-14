@@ -1,6 +1,6 @@
 # Publicações | Full-text publications
 
-[Pesquisa em português](../README.pt-BR.md) · [Research in English](../README.md) · [Como citar](../CITATION.md)
+[Pesquisa em português](../README.pt-BR.md) · [Research in English](../README.md) · [Como citar](../CITATION.md) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 | Data | Documento | Acesso |
 | --- | --- | --- |
