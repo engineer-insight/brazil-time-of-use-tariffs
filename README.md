@@ -88,7 +88,11 @@ The research agenda includes actual demand response, time-band calibration, dist
 
 Technical Notes I and II are being integrated into a **policy note under revision**, with participation by **Prof. Dr. Géremi Gilson Dranka**. It has not been submitted or published; the formal author list will be recorded in the final version.
 
-The tariff research also connects to [ongoing work on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md). Technical Note I, pp. 11 and 14, includes an ONS-based residual-load chart and references the work in progress. The related manuscript remains private.
+The tariff research also connects to [ongoing work on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility). Technical Note I, pp. 11 and 14, includes an ONS-based residual-load chart and references the work in progress. The related manuscript remains private.
+
+The [electricity-market and retail research area](https://github.com/engineer-insight/brazil-electricity-market) examines the complementary questions of market opening, commercialization and consumer decisions. Together, the three lines connect price signals, customer and network constraints, system flexibility and market design.
+
+[Integrated research portfolio](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md)
 
 [Methodology](./methodology.md) · [Source data and reference dates](./sources.md) · [Citation guide](./CITATION.md) · [Felipe Figueiró's profile](https://github.com/engineer-insight)
 
