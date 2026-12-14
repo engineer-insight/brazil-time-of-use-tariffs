@@ -12,7 +12,7 @@ Como a estrutura tarifária altera a conta de energia e em que condições a mud
 
 ## Resultados da pesquisa independente
 
-As simulações abaixo foram concluídas em **9 de dezembro de 2026**, antes da deliberação da ANEEL. Avaliam parâmetros da Tarifa Branca e cenários de flexibilidade; não estimam os efeitos da decisão aprovada.
+As simulações foram concluídas em **9 de dezembro de 2026**, antes da aprovação da Tarifa Hora Certa em 11/12. Avaliam parâmetros da Tarifa Branca e cenários de flexibilidade, não os efeitos da regra aprovada. Os resultados mostram por que o diagnóstico individual e a coordenação da reposição de carga são relevantes para consumidores e redes.
 
 ### 01 | O perfil de consumo determina a aderência econômica
 
@@ -41,6 +41,8 @@ São resultados de sensibilidade de curvas representativas, não constatações 
 ---
 
 ## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
+
+A contribuição individual à CP 46/2025 foi citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026. O RAC registrou cinco entradas aceitas e cinco parcialmente aceitas, e o voto documenta a comunicação individualizada. [Rastreabilidade documental e alcance da contribuição](./regulatory-record.pt-BR.md).
 
 A Diretoria da ANEEL aprovou a ampliação da aplicação da tarifa horária na baixa tensão. Pelo critério de consumo, o público-alvo estimado é de **5,8 milhões de unidades consumidoras até 2031**. A denominação regulatória Tarifa Branca permanece, enquanto Hora Certa é o nome utilizado na comunicação ao consumidor.
 
