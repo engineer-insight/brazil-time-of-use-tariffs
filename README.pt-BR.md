@@ -1,6 +1,6 @@
 # Tarifas horárias, flexibilidade e redes de distribuição
 
-**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e mercado de energia · Desde 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Engenheiro eletricista e consultor em energia · Setor elétrico desde 2014 · Pesquisa tarifária desde 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md)
 
@@ -9,6 +9,16 @@
 ![Pesquisa de 2026: 499 perfis de consumo em 12 concessões e 99 redes-tipo.](./figures/research-overview-pt.svg)
 
 Como a estrutura tarifária altera a conta de energia e em que condições a mudança dos horários de consumo também beneficia a rede? Essa questão orienta meus estudos desde 2018. A pesquisa conecta engenharia elétrica, economia da energia e regulação, com aplicações em gestão de consumo, flexibilidade e novos serviços na baixa tensão.
+
+## Contexto profissional e consultoria
+
+Atuo no setor elétrico desde junho de 2014 (cerca de 13 anos de experiência em dezembro de 2026), com mais de uma década na **GV Energy / ENGIE Soluções (2014–2025)** e consultoria independente pela **AXIONN desde 2025**.
+
+Esta linha de estudos, desenvolvida desde 2018, tem origem na prática da consultoria em energia: avaliação de consumo e aderência tarifária, otimização contratual e de custos, medição, telemetria e faturamento de grandes consumidores e carteiras multiunidades. A pesquisa pública amplia essa perspectiva para consumidores de baixa tensão, geração distribuída, armazenamento e efeitos técnicos e econômicos sobre as redes de distribuição.
+
+As aplicações incluem comparação de faturas, gestão do consumo, análise de viabilidade de recursos atrás do medidor e avaliação regulatória. As simulações publicadas são estudos independentes, não documentos de clientes ou trabalhos institucionais de antigos empregadores.
+
+[Trajetória profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md#trajetória-profissional-e-entregas) · [Consultoria AXIONN](https://axionnenergia.com/sobre)
 
 ## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
 
