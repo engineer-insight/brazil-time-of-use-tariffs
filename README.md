@@ -1,64 +1,96 @@
 # Time-of-use tariffs, demand flexibility and distribution networks in Brazil
 
-**Felipe Figueiró** · Applied research in electrical engineering · 2018–present
+**Felipe Figueiró · Applied research in electrical engineering and energy markets · Since 2018**
 
-[Português](./README.pt-BR.md) · [Full-text documents](./publications/README.md) · [Methodology](./methodology.md) · [Sources](./sources.md) · [Profile](https://github.com/engineer-insight)
+[Português](./README.pt-BR.md) · **English**
 
-How do time-of-use tariffs affect customers' electricity bills, and under what conditions does shifting demand also benefit distribution networks? I have investigated these questions through load-profile and tariff studies since 2018.
+[Publications](./publications/README.md) · [Methodology](./methodology.md) · [Regulatory record](./regulatory-record.md) · [Sources](./sources.md) · [Citation guide](./CITATION.md)
 
-The research brings together commercial applications, representative low-voltage consumption profiles, demand-flexibility scenarios and contributions to ANEEL's tariff-modernization process.
+![2026 research: 499 load profiles across 12 distribution concessions and 99 representative network curves.](./figures/research-overview-en.svg)
 
-## Publications and research history
+How do tariff structures affect electricity bills, and when does shifting demand also benefit distribution networks? These questions have guided my research since 2018. The work connects electrical engineering, energy economics and regulation, with applications in energy management, demand flexibility and new low-voltage services.
 
-| Period | Document | Scope |
-| --- | --- | --- |
-| **2020** | [Electrical Engineering final project, PUCRS](https://hdl.handle.net/10923/27902) | Tariff optimization across 12 multisite commercial units; four had favorable outcomes under the White tariff. |
-| **Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | Load-profile suitability, customer communication, demand-response monitoring and tariff transition. |
-| **Nov 2026** | [Technical Note I — Tarifa Hora Certa e flexibilidade na baixa tensão](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 B3 profiles, storage and load-shifting scenarios, illustrative circuit effects. |
-| **Dec 2026** | [Technical Note II — Hora Certa e participação da baixa tensão, revision 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles across 12 concessions and 99 network curves, with tariff and energy-return scenarios. |
-| **Under revision** | Policy note | Integrates Technical Notes I and II and their technical-regulatory context, with participation by Prof. Dr. Géremi Gilson Dranka. |
+## Tarifa Hora Certa | Decision of 11 December 2026
 
-PDFs of the three 2026 technical documents are available in [publications](./publications/README.md). The Technical Note I PDF here is dated **22 November 2026**; a later version dated **25 November 2026** is not included in this repository.
+ANEEL's Board approved the expansion of time-of-use pricing for low-voltage customers. Under the consumption criterion, the estimated target group comprises **5.8 million consumer units by 2031**. *Tarifa Branca* (White Tariff) remains the regulatory name; *Tarifa Hora Certa* is the customer-facing name.
 
-## Findings from the 2026 studies
+| Implementation stage | Reference average monthly consumption |
+| :--- | ---: |
+| April 2028 | ≥ 1,800 kWh |
+| April 2029 | ≥ 1,000 kWh |
+| April 2031 | ≥ 500 kWh |
 
-### Consumer profiles and tariff choice
+The decision includes individual advance notice and at least three information-only billing cycles, without financial effects, for customers enrolled under these stages. Under Cycle 2, utilities are to submit tariff-structure proposals within 120 days of the resolution taking effect.
 
-Technical Note II examines **499 equally weighted representative load profiles**, comparing annual TE and TUSD charges under Conventional and White tariffs. With no change in demand timing, **291 profiles** incurred charges at or below the Conventional tariff. With a simulated shift of **15% of weekday peak-period energy**, the count rose to **387**.
+[**Read ANEEL's decision summary**](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) · [Rapporteur's vote](https://www2.aneel.gov.br/aplicacoes/noticias_area/arquivos/6rpe2026-item01-48500.034060-2025-88.pdf) · [Regulatory record](./regulatory-record.md)
 
-![Representative load profiles with annual TE and TUSD charges at or below Conventional cost under different peak-period energy-shifting scenarios.](./figures/tariff-scenarios-en.svg)
+*Source: vote of 11 December 2026, paragraphs 323 and 352–354, and decision item IV. The table summarizes the consumption criterion; other rules, exceptions and transition arrangements are detailed in the official documents.*
 
-The comparison uses selected representative profile types, excludes on-site generation in its main scenario, and excludes taxes and tariff flags. These are not observed market-wide shares of low-voltage consumers.
+---
 
-### Distribution-network effects
+## Independent research findings
 
-The hour and duration of energy return change the simulated maximum demand. Across **99 representative network curves**, shifting 20% of peak-period energy into a two-hour window produced peaks above the original maximum in **37 curves** with midday return (12:00–14:00), compared with **67 curves** at the start of nighttime off-peak.
+The simulations below were completed on **9 December 2026**, before ANEEL's decision. They examine White Tariff parameters and demand-flexibility scenarios; they do not estimate the effects of the approved framework.
 
-When the same energy was returned over 30 minutes, the counts were **93 and 91 curves**, respectively.
+### 01 | Load profiles determine economic suitability
 
-![Representative network curves exceeding their original maximum under different return periods and durations.](./figures/network-peak-sensitivity-en.svg)
+In Technical Note II, **58.3% of the 499 profiles analyzed** had annual TE + TUSD charges at or below Conventional tariff charges, without changing demand timing. With a simulated shift of 15% of weekday peak-period energy to off-peak, the share rose to **77.6%**.
 
-These are sensitivity results for representative curves, not evidence of actual feeder overload. [Technical Note I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) also uses an illustrative pump example in which the same tariff savings can coincide with different circuit peaks.
+![Scenarios shifting 0%, 5%, 10%, 15% and 20% of peak-period energy: respectively 291, 321, 359, 387 and 419 of 499 profiles at or below Conventional tariff charges.](./figures/tariff-scenarios-en.svg)
 
-## Regulatory participation
+*Scope:* equally weighted CTR representative profiles, constant total energy consumption, no distributed generation, excluding taxes, tariff flags and public-lighting charges. These shares describe the simulated profiles, not the national customer population.
 
-In March 2026, I submitted an [individual contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md). ANEEL's **Joint Technical Note 14/2026** records that contribution in **items 127, 146 and 203**, concerning demand response, communication and individual customer information.
+**Practical implication:** monthly consumption is an eligibility criterion, but understanding load profiles and customers' operational constraints is essential to assess tariff suitability and available flexibility.
 
-ANEEL approved the Tarifa Hora Certa framework on **11 December 2026**, after both independent technical notes had been completed. Their simulations reflect the tariff parameters and assumptions available at the respective analysis cutoffs, not a recalculation under the final approved rules.
+[Technical Note II — full methods and results](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
 
-[Regulatory record and ANEEL references](./regulatory-record.pt-BR.md)
+### 02 | Load-restoration duration also matters for networks
+
+Across 99 representative network curves, shifting 20% of peak-period energy into a two-hour window raised the original maximum in 37 curves with restoration starting at noon, compared with 67 at the start of nighttime off-peak. With restoration concentrated into 30 minutes, the counts increased to 93 and 91.
+
+![Network curves exceeding their original maximum, out of 99: two hours, 37 at noon and 67 at nighttime off-peak start; one hour, 62 and 76; 30 minutes, 93 and 91.](./figures/network-peak-sensitivity-en.svg)
+
+These are sensitivity results for representative curves, not evidence of actual feeder overload. [Technical Note I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) also presents an illustrative pump example in which equal tariff savings coincide with different circuit peaks.
+
+**Practical implication:** scheduling EV charging, storage and other flexible loads requires consideration of prices, local net load, asset constraints and the concentration of restored demand. This is relevant to tariff redesign under Cycle 2.
+
+[Methods, assumptions and limitations](./methodology.md)
+
+---
+
+## Publications | Research timeline
+
+| Date | Document | Scope |
+| :--- | :--- | :--- |
+| **2020** | [Electrical Engineering undergraduate thesis · PUCRS](https://hdl.handle.net/10923/27902) | 12 multisite commercial units; four economically suitable for the White Tariff. |
+| **8 Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | Tariff suitability, consumer information, transition and response monitoring. |
+| **22 Nov 2026** | [Technical Note I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 B3 commercial profiles, load shifting, distributed generation and storage. |
+| **9 Dec 2026** | [Technical Note II · revision 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles, 12 concessions and 99 representative network curves. |
+| **Under revision** | Policy note | Integrates Technical Notes I and II and their technical-regulatory context. |
+
+The full-text documents are in Portuguese. Technical Note I is available here in its **22 November 2026** edition; a later revision dated **25 November 2026** is not included.
+
+[**Browse the full-text publications**](./publications/README.md)
+
+## Regulatory participation | Public Consultation 46/2025
+
+In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five entries as accepted and five as partially accepted.
+
+ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
+
+The acceptance count refers to entries, not individual recommendations. The decision reflects the work of ANEEL's technical teams and Board and the participatory regulatory process.
+
+[**Read the documentary record and references**](./regulatory-record.md) · [Original submission (PDF, Portuguese)](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
 ## Ongoing research
 
-Technical Notes I and II are being integrated into a **policy note under revision**, with participation by **Prof. Dr. Géremi Gilson Dranka**. The document consolidates the earlier analyses and their technical-regulatory context ahead of submission. **It has not been submitted or published**, and the formal author list will be recorded in the final version.
+The research agenda includes actual demand response, time-band calibration, distributed energy resource integration and flexibility opportunities as the low-voltage retail market opens.
 
-The tariff research also connects to ongoing work on Brazil's interconnected power system. [Technical Note I, pages 11 and 14](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf), contains an ONS-based residual-load chart and references academic work in development. The related manuscript remains private.
+Technical Notes I and II are being integrated into a **policy note under revision**, with participation by **Prof. Dr. Géremi Gilson Dranka**. It has not been submitted or published; the formal author list will be recorded in the final version.
 
-[Ongoing power-system research](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md)
+The tariff research also connects to [ongoing work on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md). Technical Note I, pp. 11 and 14, includes an ONS-based residual-load chart and references the work in progress. The related manuscript remains private.
 
-## Research documentation
-
-[Publications and versions](./publications/README.md) · [Methods and assumptions](./methodology.md) · [Source data and dates](./sources.md) · [Citation guide](./CITATION.md)
+[Methodology](./methodology.md) · [Source data and reference dates](./sources.md) · [Citation guide](./CITATION.md) · [Felipe Figueiró's profile](https://github.com/engineer-insight)
 
 ---
 
