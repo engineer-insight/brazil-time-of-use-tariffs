@@ -9,8 +9,8 @@
 | 22/11/2026 | Nota Técnica I, *Tarifa Hora Certa e flexibilidade na baixa tensão*, 14 páginas | [PDF](./2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) |
 | 09/12/2026 | Nota Técnica II, *Hora Certa e participação da baixa tensão*, revisão 3, 15 páginas | [PDF](./2026-12-09_Nota_Tecnica_II_Rev3.pdf) |
 
-A Nota I disponibilizada aqui é a edição de **22/11/2026**, conforme a própria capa. Uma versão posterior foi produzida em **25/11/2026**. As duas datas identificam versões distintas.
+A Nota Técnica I é datada de **22/11/2026**, conforme a capa.
 
-The Technical Note I PDF here is dated **22 November 2026**. A subsequent version is dated **25 November 2026**. Both dates refer to distinct versions.
+Technical Note I is dated **22 November 2026**, as shown on its cover.
 
 Os PDFs foram apenas organizados em nomes descritivos, mantendo os arquivos originais sem alterações de conteúdo.

@@ -10,9 +10,9 @@ Figueiró, F. A. (2020). *Análise da curva de carga para otimização tarifári
 
 Figueiró, F. (2026, 8 de março). *Contribuição à Consulta Pública nº 46/2025: Modernização das Tarifas de Distribuição – Ciclo 1*. Contribuição técnica individual, 20 p., processo ANEEL 48500.034060/2025-88.
 
-**[Nota Técnica I · versão disponível, 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
+**[Nota Técnica I · 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p. Edição de 22/11/2026. Há versão posterior de 25/11/2026, não anexada aqui.
+Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p.
 
 **[Nota Técnica II · 2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 
