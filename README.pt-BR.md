@@ -76,7 +76,6 @@ São resultados de sensibilidade de curvas representativas, não constatações 
 | **08 mar 2026** | [Contribuição à CP ANEEL 46/2025](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | Aderência tarifária, informação, transição e monitoramento da resposta. |
 | **22 nov 2026** | [Nota Técnica I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 perfis B3, deslocamento de carga, geração distribuída e armazenamento. |
 | **09 dez 2026** | [Nota Técnica II · revisão 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis, 12 concessões e 99 redes-tipo. |
-| **Em revisão** | Policy note | Integração das Notas I e II e de seu contexto técnico-regulatório. |
 
 Os documentos estão em português. A Nota Técnica I é datada de **22/11/2026**.
 
@@ -96,9 +95,7 @@ O acolhimento é contabilizado por registro, não por recomendação individual.
 
 A agenda de investigação inclui a resposta efetiva da demanda, a calibragem dos postos tarifários, a integração de recursos energéticos distribuídos e as oportunidades de flexibilidade na abertura da baixa tensão.
 
-As Notas I e II estão sendo integradas em uma **policy note em revisão**, com participação do **Prof. Dr. Géremi Gilson Dranka**. O trabalho ainda não foi submetido ou publicado; a autoria formal será registrada na versão final.
-
-A pesquisa tarifária conecta-se também à [investigação sobre a operação e a flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md). A Nota I, pp. 11 e 14, contém gráfico da carga residual baseado em dados do ONS e referência ao trabalho em desenvolvimento. O manuscrito permanece reservado.
+Os estudos tarifários se relacionam à [pesquisa sobre a operação e a flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md). A Nota I apresenta uma análise da carga residual com dados do ONS.
 
 A [linha de pesquisa sobre mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) investiga questões complementares de abertura, comercialização e decisões do consumidor. As três linhas relacionam sinais de preço, restrições do consumidor e da rede, flexibilidade do sistema e organização do mercado.
 

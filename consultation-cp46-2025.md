@@ -21,7 +21,7 @@ Eight recommendations covered: transparent and segmented monitoring; phased expa
 - [**Item 146, PDF page 28**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=28), among contributors favoring *Tarifa Hora Certa* as a consumer-facing name.
 - [**Item 203, PDF page 39**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39), explicitly highlighting and quoting the contribution about individualized bill comparisons and consumer-profile classification.
 
-On **11 December 2026**, ANEEL approved the new tariff framework with individual advance notice and at least three information-only comparative billing cycles. These measures are consistent with proposals in the submission. The report's additional proposed formal classification of consumers should not be described as an approved legal requirement without further verification.
+On **11 December 2026**, ANEEL approved the new tariff framework with individual advance notice and at least three information-only comparative billing cycles. These measures are consistent with proposals in the submission. The approved measures include individualized communication; the proposed formal classification is distinct from that requirement.
 
 [ANEEL — decision summary, 11 December 2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
 

@@ -30,4 +30,4 @@ The note also includes separate analyses of commercial BDGD records (reference d
 
 ## Interpretation
 
-Representative curves and hypothetical load shifts support scenario comparisons; they do not measure actual consumer response or physical feeder conditions. Site-specific decisions require measured load, operational constraints and network data. Processing code and intermediate matrices are not included in this public collection.
+Representative curves and hypothetical load shifts support scenario comparisons; they do not measure actual consumer response or physical feeder conditions. Site-specific decisions require measured load, operational constraints and network data.
