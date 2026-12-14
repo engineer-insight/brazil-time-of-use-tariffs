@@ -42,7 +42,7 @@ São resultados de sensibilidade de curvas representativas, não constatações 
 
 ## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
 
-A contribuição individual à CP 46/2025 foi citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026. O RAC registrou cinco entradas aceitas e cinco parcialmente aceitas, e o voto documenta a comunicação individualizada. [Rastreabilidade documental e alcance da contribuição](./regulatory-record.pt-BR.md).
+A contribuição individual à CP 46/2025 foi citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026. O RAC registrou cinco registros aceitos e cinco parcialmente aceitos (IDs 546–555), e o voto documenta a comunicação individualizada. [Rastreabilidade documental e alcance da contribuição](./regulatory-record.pt-BR.md).
 
 A Diretoria da ANEEL aprovou a ampliação da aplicação da tarifa horária na baixa tensão. Pelo critério de consumo, o público-alvo estimado é de **5,8 milhões de unidades consumidoras até 2031**. A denominação regulatória Tarifa Branca permanece, enquanto Hora Certa é o nome utilizado na comunicação ao consumidor.
 
