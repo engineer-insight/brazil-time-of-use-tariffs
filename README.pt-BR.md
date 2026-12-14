@@ -88,7 +88,11 @@ A agenda de investigação inclui a resposta efetiva da demanda, a calibragem do
 
 As Notas I e II estão sendo integradas em uma **policy note em revisão**, com participação do **Prof. Dr. Géremi Gilson Dranka**. O trabalho ainda não foi submetido ou publicado; a autoria formal será registrada na versão final.
 
-A pesquisa tarifária conecta-se também à [investigação sobre a operação e a flexibilidade do SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md). A Nota I, pp. 11 e 14, contém gráfico da carga residual baseado em dados do ONS e referência ao trabalho em desenvolvimento. O manuscrito permanece reservado.
+A pesquisa tarifária conecta-se também à [investigação sobre a operação e a flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md). A Nota I, pp. 11 e 14, contém gráfico da carga residual baseado em dados do ONS e referência ao trabalho em desenvolvimento. O manuscrito permanece reservado.
+
+A [linha de pesquisa sobre mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) investiga questões complementares de abertura, comercialização e decisões do consumidor. As três linhas relacionam sinais de preço, restrições do consumidor e da rede, flexibilidade do sistema e organização do mercado.
+
+[Portfólio integrado de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md)
 
 [Metodologia](./methodology.pt-BR.md) · [Bases e datas de referência](./sources.md) · [Como citar](./CITATION.md) · [Perfil de Felipe Figueiró](https://github.com/engineer-insight)
 
