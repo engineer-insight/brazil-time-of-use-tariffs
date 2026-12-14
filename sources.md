@@ -14,9 +14,9 @@ Figueiró, Felipe Alves. *Análise da curva de carga para otimização tarifári
 
 Figueiró, Felipe. *Contribuição à Consulta Pública nº 46/2025: Modernização das Tarifas de Distribuição – Ciclo 1, Aplicação automática da tarifa horária na baixa tensão*. **8 de março de 2026**, 20 páginas. Processo **48500.034060/2025-88**. [Síntese da contribuição](./consultation-cp46-2025.pt-BR.md) e [registro de análise pela ANEEL](./regulatory-record.pt-BR.md).
 
-**2026 · [Nota Técnica I, versão disponibilizada de 22/11](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
+**2026 · [Nota Técnica I, 22/11/2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, **22 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento. Há uma versão posterior datada de **25/11/2026**, citada no histórico da pesquisa; o PDF aqui disponibilizado é a edição de **22/11/2026**.
+Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, **22 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento.
 
 **2026 · [Nota Técnica II](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 

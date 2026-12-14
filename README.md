@@ -68,7 +68,7 @@ These are sensitivity results for representative curves, not evidence of actual 
 | **9 Dec 2026** | [Technical Note II · revision 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles, 12 concessions and 99 representative network curves. |
 | **Under revision** | Policy note | Integrates Technical Notes I and II and their technical-regulatory context. |
 
-The full-text documents are in Portuguese. Technical Note I is available here in its **22 November 2026** edition; a later revision dated **25 November 2026** is not included.
+The full-text documents are in Portuguese. Technical Note I is dated **22 November 2026**.
 
 [**Browse the full-text publications**](./publications/README.md)
 

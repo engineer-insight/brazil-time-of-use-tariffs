@@ -68,7 +68,7 @@ São resultados de sensibilidade de curvas representativas, não constatações 
 | **09 dez 2026** | [Nota Técnica II · revisão 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis, 12 concessões e 99 redes-tipo. |
 | **Em revisão** | Policy note | Integração das Notas I e II e de seu contexto técnico-regulatório. |
 
-Os documentos estão em português. A Nota I disponibilizada é a edição de **22/11/2026**; uma revisão posterior de **25/11/2026** não está anexada.
+Os documentos estão em português. A Nota Técnica I é datada de **22/11/2026**.
 
 [**Acessar a biblioteca de publicações**](./publications/README.md)
 
