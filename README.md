@@ -1,6 +1,6 @@
 # Time-of-use tariffs, demand flexibility and distribution networks in Brazil
 
-**Felipe Figueiró · Applied research in electrical engineering and energy markets · Since 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Electrical engineer and energy consultant · Electricity sector since 2014 · Tariff research since 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English**
 
@@ -9,6 +9,16 @@
 ![2026 research: 499 load profiles across 12 distribution concessions and 99 representative network curves.](./figures/research-overview-en.svg)
 
 How do tariff structures affect electricity bills, and when does shifting demand also benefit distribution networks? These questions have guided my research since 2018. The work connects electrical engineering, energy economics and regulation, with applications in energy management, demand flexibility and new low-voltage services.
+
+## Professional and consulting context
+
+I have worked in Brazil's electricity sector since June 2014 (nearly 13 years of experience as of December 2026), including more than a decade at **GV Energy / ENGIE Soluções (2014–2025)** and independent consulting through **AXIONN since 2025**.
+
+This research line, developed since 2018, is grounded in practical energy consulting: assessing consumption and tariff suitability, optimizing contracts and energy costs, and working with metering, telemetry and billing for large consumers and multisite portfolios. The public studies extend that perspective to low-voltage consumers, distributed generation and storage, and the technical and economic implications for distribution networks.
+
+Applications include comparative billing, load-management strategies, feasibility assessment of behind-the-meter resources and regulatory analysis. The published simulations are independent research, not client case files or studies issued by a former employer.
+
+[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
 
 ## Tarifa Hora Certa | Decision of 11 December 2026
 
