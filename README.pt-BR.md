@@ -1,6 +1,6 @@
 # Tarifas horárias, flexibilidade e redes de distribuição
 
-**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e mercado de energia · Desde 2018**
+**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e mercado de energia · Desde 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md)
 
