@@ -13,6 +13,8 @@ Em **8 de março de 2026**, apresentei contribuição técnica individual sobre 
 | NT Conjunta 14/2026, § 127 | Discussão de elasticidade e heterogeneidade da resposta da demanda. |
 | NT Conjunta 14/2026, § 146 | Sugestão de nome Tarifa Hora Certa, compartilhada com outros participantes. |
 | NT Conjunta 14/2026, §§ 203–204 | Destaque nominal à contribuição no § 203; o § 204 orienta mensagens conforme o perfil definido no parágrafo anterior. |
+| Anexo IV da NT 14/2026, § IV.299 | Prevê incorporar ao RAIR a análise do sandbox da Energisa apresentada por Felipe Figueiró, juntamente com outros resultados. |
+| Anexo IV da NT 14/2026, § IV.309 | Registra a proposta de comunicação como obrigação operacional, com comparação automática e simuladores antes do enquadramento. |
 | Anexo IV da NT 14/2026, §§ IV.310–311 | A área técnica cita o argumento apresentado ao justificar a manutenção de três ciclos informativos, já previstos na minuta. |
 | Voto de 11/12/2026, § 308, VII e VIII | Comunicação diferenciada conforme efeito favorável, neutro ou desfavorável, com detalhamento do faturamento informativo. |
 | Voto de 11/12/2026, §§ 319 e 352 | Indicadores de acompanhamento e manutenção do mínimo de três ciclos informativos nas etapas por consumo. |
@@ -23,11 +25,22 @@ Em **8 de março de 2026**, apresentei contribuição técnica individual sobre 
 
 O RAC da CP 46/2025 (aba RAC, IDs 546–555) registra dez entradas em nome de Felipe Figueiró, abrangendo os sete temas da consulta. Cinco foram classificadas como aceitas e cinco como parcialmente aceitas. Esses registros podem reunir várias propostas; o resultado não significa adoção integral de todas as recomendações nem atribuição exclusiva da decisão.
 
-| Frente | Resultado documentado |
-| :--- | :--- |
-| Informação ao consumidor | Comunicação individualizada e comparação com consumo medido. |
-| Faturamento informativo | Argumento considerado para manter o mínimo de três ciclos. |
-| Monitoramento | Pedido parcialmente acolhido, com indicadores de fatura e deslocamento de consumo. |
+| ID | Frente | Aceite no RAC | Alcance da resposta |
+| :--- | :--- | :--- | :--- |
+| 546 | Expansão e maturidade | Parcialmente aceita | Medição por posto e acompanhamento; expansão não condicionada à comprovação prévia de maturidade. |
+| 547 | Monitoramento público | Parcialmente aceita | Indicadores desde os ciclos iniciais; abertura solicitada não é fixada para todos os indicadores. |
+| 548 | Nome da modalidade | Aceita | Tarifa Hora Certa para comunicação; Tarifa Branca como denominação regulatória; teste das denominações complementares dos postos. |
+| 549 | Sinal tarifário | Aceita | Custo marginal de capacidade como parâmetro preponderante; motivação reforçada e informação quando houver agravamento. |
+| 550 | Medição e faturamento informativo | Aceita | Mínimo de três ciclos com dados medidos; comunicação conforme perfil; medição por posto, não necessariamente medidor inteligente. |
+| 551 | Avaliação de resultados | Parcialmente aceita | Indicadores de modulação distinguem deslocamento de mera reprecificação; não há ARR prévia como condição da expansão. |
+| 552 | Público inicial | Parcialmente aceita | Início pelos maiores consumos e monitoramento público; expansão em etapas prefixadas. |
+| 553 | Comunicação e educação tarifária | Aceita | Plano antes do enquadramento, comunicação segmentada e comparação com consumo medido antes de efeito financeiro. |
+| 554 | Créditos de MMGD | Aceita | Explicitação das regras existentes de apuração, valoração e compensação por posto, com exemplos no Anexo VI; não cria novo regime de créditos. |
+| 555 | Flexibilidade e armazenamento | Parcialmente aceita | Tratamento das novas estações comerciais de recarga e estudos de outras tecnologias; não estabelece disciplina específica para baterias. |
+
+[**Consultar as dez respostas oficiais, transcritas integralmente da coluna K do RAC**](./rac-cp46-2025.pt-BR.md). Fonte: planilha `CP046_RAC_vSEI.xlsx`, aba RAC, linhas 547–556; conferência em 14/12/2026.
+
+No caso da geração distribuída (ID 554), o aceite explicita a sistemática de compensação já prevista na Lei nº 14.300/2022 e na REN nº 1.000/2021. O Anexo VI da NT 14/2026 apresenta exemplos de faturamento; a resposta não atribui à contribuição a criação do mecanismo nem estabelece diretrizes próprias de armazenamento.
 
 [Consultar a síntese da contribuição](./consultation-cp46-2025.pt-BR.md)
 
