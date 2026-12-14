@@ -12,7 +12,7 @@ How do tariff structures affect electricity bills, and when does shifting demand
 
 ## Independent research findings
 
-The simulations below were completed on **9 December 2026**, before ANEEL's decision. They examine White Tariff parameters and demand-flexibility scenarios; they do not estimate the effects of the approved framework.
+The simulations were completed on **9 December 2026**, before the approval of Tarifa Hora Certa on 11 December. They examine White Tariff parameters and flexibility scenarios, not the effects of the approved rule. The findings show why individual load-profile assessment and coordinated load restoration matter for consumers and networks.
 
 ### 01 | Load profiles determine economic suitability
 
@@ -41,6 +41,8 @@ These are sensitivity results for representative curves, not evidence of actual 
 ---
 
 ## Tarifa Hora Certa | Decision of 11 December 2026
+
+The individual submission to Public Consultation 46/2025 was cited in items 127, 146 and 203 of Joint Technical Note 14/2026. The assessment report records five accepted and five partially accepted entries; the vote documents individualized communication. [Documentary traceability and scope of the contribution](./regulatory-record.md).
 
 ANEEL's Board approved the expansion of time-of-use pricing for low-voltage customers. Under the consumption criterion, the estimated target group comprises **5.8 million consumer units by 2031**. *Tarifa Branca* (White Tariff) remains the regulatory name; *Tarifa Hora Certa* is the customer-facing name.
 
