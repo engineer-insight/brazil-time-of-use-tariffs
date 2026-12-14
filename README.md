@@ -16,7 +16,7 @@ The simulations were completed on **9 December 2026**, before the approval of Ta
 
 ### 01 | Load profiles determine economic suitability
 
-In Technical Note II, **58.3% of the 499 profiles analyzed** had annual TE + TUSD charges at or below Conventional tariff charges, without changing demand timing. With a simulated shift of 15% of weekday peak-period energy to off-peak, the share rose to **77.6%**.
+In Technical Note II, **58.3% of the 499 profiles analyzed** had annual energy and distribution tariff charges (TE + TUSD) at or below Conventional tariff charges, without changing demand timing. With a simulated shift of 15% of weekday peak-period energy to off-peak, the share rose to **77.6%**.
 
 ![Scenarios shifting 0%, 5%, 10%, 15% and 20% of peak-period energy: respectively 291, 321, 359, 387 and 419 of 499 profiles at or below Conventional tariff charges.](./figures/tariff-scenarios-en.svg)
 
@@ -42,7 +42,7 @@ These are sensitivity results for representative curves, not evidence of actual 
 
 ## Tarifa Hora Certa | Decision of 11 December 2026
 
-The individual submission to Public Consultation 46/2025 was cited in items 127, 146 and 203 of Joint Technical Note 14/2026. The assessment report records five accepted and five partially accepted entries; the vote documents individualized communication. [Documentary traceability and scope of the contribution](./regulatory-record.md).
+The individual submission to Public Consultation 46/2025 was cited in items 127, 146 and 203 of Joint Technical Note 14/2026. The assessment report records five accepted and five partially accepted contribution records (IDs 546–555); the vote documents individualized communication. [Documentary traceability and scope of the contribution](./regulatory-record.md).
 
 ANEEL's Board approved the expansion of time-of-use pricing for low-voltage customers. Under the consumption criterion, the estimated target group comprises **5.8 million consumer units by 2031**. *Tarifa Branca* (White Tariff) remains the regulatory name; *Tarifa Hora Certa* is the customer-facing name.
 
@@ -81,7 +81,7 @@ The full-text documents are in Portuguese. Technical Note I is dated **22 Novemb
 
 ## Regulatory participation | Public Consultation 46/2025
 
-In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five entries as accepted and five as partially accepted.
+In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five contribution records as accepted and five as partially accepted.
 
 ANEEL cited my contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
 
