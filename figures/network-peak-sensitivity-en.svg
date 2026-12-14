@@ -1,43 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="618" viewBox="0 0 1040 618" role="img" aria-labelledby="title desc"><title id="title">The return window changes the network peak</title><desc id="desc">99 representative network curves · 20% of peak-period energy shifted · curves above their original peak</desc>
-<rect width="1040" height="618" rx="12" fill="#ffffff"/>
-<rect x="0" y="0" width="8" height="618" fill="#007B83"/>
-<text x="46" y="64" fill="#123047" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">The return window changes the network peak</text>
-<text x="46" y="98" fill="#4d6170" font-family="Arial, Helvetica, sans-serif" font-size="16">99 representative network curves · 20% of peak-period energy shifted · curves above their original peak</text>
-<line x1="46" y1="121" x2="995" y2="121" stroke="#dae5ec" stroke-width="1.4"/>
-<line x1="348" y1="148" x2="348" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray=""/>
-<text x="348" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">0</text>
-<line x1="493" y1="148" x2="493" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
-<text x="493" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">25</text>
-<line x1="638" y1="148" x2="638" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
-<text x="638" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">50</text>
-<line x1="783" y1="148" x2="783" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
-<text x="783" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">75</text>
-<line x1="928" y1="148" x2="928" y2="537" stroke="#e1e9ef" stroke-width="1" stroke-dasharray="4 6"/>
-<text x="928" y="560" fill="#6b7d8a" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">100</text>
-<text x="56" y="192" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">2 hours</text>
-<line x1="46" y1="258" x2="990" y2="258" stroke="#edf2f5"/>
-<text x="331" y="190" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Midday</text>
-<rect x="348" y="169" width="214.6" height="27" rx="3" fill="#007B83"/>
-<text x="574.6" y="189" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">37</text>
-<text x="331" y="226" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Early night</text>
-<rect x="348" y="205" width="388.59999999999997" height="27" rx="3" fill="#234A70"/>
-<text x="748.5999999999999" y="225" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">67</text>
-<text x="56" y="328" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">1 hour</text>
-<line x1="46" y1="394" x2="990" y2="394" stroke="#edf2f5"/>
-<text x="331" y="326" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Midday</text>
-<rect x="348" y="305" width="359.6" height="27" rx="3" fill="#007B83"/>
-<text x="719.6" y="325" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">62</text>
-<text x="331" y="362" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Early night</text>
-<rect x="348" y="341" width="440.8" height="27" rx="3" fill="#234A70"/>
-<text x="800.8" y="361" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">76</text>
-<text x="56" y="464" fill="#173b50" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">30 min</text>
-<text x="331" y="462" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Midday</text>
-<rect x="348" y="441" width="539.4" height="27" rx="3" fill="#007B83"/>
-<text x="899.4" y="461" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">93</text>
-<text x="331" y="498" text-anchor="end" fill="#506270" font-family="Arial, Helvetica, sans-serif" font-size="16">Early night</text>
-<rect x="348" y="477" width="527.8" height="27" rx="3" fill="#234A70"/>
-<text x="887.8" y="497" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#173b50" font-size="17">91</text>
-<text x="348" y="587" fill="#294b60" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Number of curves (out of 99)</text>
-<text x="46" y="608" fill="#677b89" font-family="Arial, Helvetica, sans-serif" font-size="12">Source: Felipe Figueiró, Technical Note II (2026), revision 3, p. 7. CTR/ANEEL curve simulations.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="626" viewBox="0 0 900 626" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Sensitivity to the timing and duration of restoration</title><desc id="desc">Two hours: 37 and 67. One hour: 62 and 76. Thirty minutes: 93 and 91. Counts among 99 network curves.</desc>
+<rect width="900" height="626" rx="8" fill="#FFFFFF"/><rect width="9" height="626" rx="3" fill="#845BA5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="40" font-size="17" fill="#54217E" font-weight="700" text-anchor="start">INDEPENDENT RESEARCH  /  TECHNICAL NOTE II</text><text x="35" y="82" font-size="29" fill="#17132C" font-weight="700" text-anchor="start">Restoration duration changes the peak</text><text x="35" y="115" font-size="20" fill="#64717D" font-weight="400" text-anchor="start">20% of peak energy shifted · 99 network curves</text><rect x="35" y="139" width="19" height="19" rx="2" fill="#54217E"/><text x="65" y="155" font-size="20" fill="#17132C" font-weight="700" text-anchor="start">From noon</text><rect x="370" y="139" width="19" height="19" rx="2" fill="#DDAA46"/><text x="400" y="155" font-size="20" fill="#17132C" font-weight="700" text-anchor="start">Nighttime off-peak start</text><text x="35" y="193" font-size="18" fill="#64717D" font-weight="700" text-anchor="start">Curves above the original peak (n)</text><line x1="190" y1="219" x2="190" y2="510" stroke="#EBE8EF" stroke-width="1.2"/><text x="190" y="532" font-size="18" fill="#64717D" font-weight="400" text-anchor="middle">0</text><line x1="347.57575757575756" y1="219" x2="347.57575757575756" y2="510" stroke="#EBE8EF" stroke-width="1.2"/><text x="347.57575757575756" y="532" font-size="18" fill="#64717D" font-weight="400" text-anchor="middle">25</text><line x1="505.1515151515151" y1="219" x2="505.1515151515151" y2="510" stroke="#EBE8EF" stroke-width="1.2"/><text x="505.1515151515151" y="532" font-size="18" fill="#64717D" font-weight="400" text-anchor="middle">50</text><line x1="662.7272727272727" y1="219" x2="662.7272727272727" y2="510" stroke="#EBE8EF" stroke-width="1.2"/><text x="662.7272727272727" y="532" font-size="18" fill="#64717D" font-weight="400" text-anchor="middle">75</text><line x1="814" y1="219" x2="814" y2="510" stroke="#EBE8EF" stroke-width="1.2"/><text x="814" y="532" font-size="18" fill="#64717D" font-weight="400" text-anchor="middle">99</text><text x="35" y="269" font-size="24" fill="#17132C" font-weight="700" text-anchor="start">2 hours</text><rect x="190" y="227" width="233.21212121212122" height="31" rx="3" fill="#54217E"/><text x="432.21212121212125" y="251" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">37</text><rect x="190" y="265" width="422.3030303030303" height="31" rx="3" fill="#DDAA46"/><text x="621.3030303030303" y="289" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">67</text><text x="35" y="368" font-size="24" fill="#17132C" font-weight="700" text-anchor="start">1 hour</text><rect x="190" y="326" width="390.7878787878788" height="31" rx="3" fill="#54217E"/><text x="589.7878787878788" y="350" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">62</text><rect x="190" y="364" width="479.030303030303" height="31" rx="3" fill="#DDAA46"/><text x="678.030303030303" y="388" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">76</text><text x="35" y="467" font-size="24" fill="#17132C" font-weight="700" text-anchor="start">30 min</text><rect x="190" y="425" width="586.1818181818181" height="31" rx="3" fill="#54217E"/><text x="785.1818181818181" y="449" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">93</text><rect x="190" y="463" width="573.5757575757576" height="31" rx="3" fill="#DDAA46"/><text x="772.5757575757576" y="487" font-size="22" fill="#17132C" font-weight="700" text-anchor="start">91</text><line x1="35" y1="552" x2="865" y2="552" stroke="#DDD6E5" stroke-width="1"/><text x="35" y="578" font-size="17" fill="#64717D" font-weight="400" text-anchor="start">Source: F. Figueiró, Technical Note II, rev. 3, p. 7 (9 Dec 2026).</text><text x="35" y="603" font-size="17" fill="#64717D" font-weight="400" text-anchor="start">ANEEL CTR curves; not evidence of physical feeder overload.</text>
+</g></svg>
