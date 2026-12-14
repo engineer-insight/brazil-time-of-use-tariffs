@@ -1,6 +1,6 @@
 # Time-of-use tariffs, demand flexibility and distribution networks in Brazil
 
-**Felipe Figueiró · Applied research in electrical engineering and energy markets · Since 2018**
+**Felipe Figueiró · Applied research in electrical engineering and energy markets · Since 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English**
 
