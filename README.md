@@ -76,6 +76,8 @@ The full-text documents are in Portuguese. Technical Note I is dated **22 Novemb
 
 In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five entries as accepted and five as partially accepted.
 
+Accepted entries include clarification of distributed generation credit compensation across time bands (ID 554), tariff calibration (ID 549), and consumer information and information-only billing (IDs 550 and 553). The incorporation of new technologies and storage was partially accepted (ID 555). [Original RAC responses, IDs 546–555 (Portuguese)](./rac-cp46-2025.pt-BR.md).
+
 ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
 
 The acceptance count refers to entries, not individual recommendations. The decision reflects the work of ANEEL's technical teams and Board and the participatory regulatory process.

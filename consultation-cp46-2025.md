@@ -15,6 +15,8 @@ Eight recommendations covered: transparent and segmented monitoring; phased expa
 
 ## Documentary record at ANEEL
 
+The CP 46/2025 assessment report records ten entries attributed to Felipe Figueiró, five accepted and five partially accepted. [Original responses by ID (Portuguese)](./rac-cp46-2025.pt-BR.md) and [English summary of their scope](./regulatory-record.md).
+
 [Joint Technical Note 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf) names Felipe Figueiró at:
 
 - [**Item 127, PDF page 25**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=25), on short-run price elasticity and heterogeneous response.
