@@ -10,15 +10,35 @@
 
 How do tariff structures affect electricity bills, and when does shifting demand also benefit distribution networks? These questions have guided my research since 2018. The work connects electrical engineering, energy economics and regulation, with applications in energy management, demand flexibility and new low-voltage services.
 
-## Professional and consulting context
+## Independent research findings
 
-I have worked in Brazil's electricity sector since June 2014 (nearly 13 years of experience as of December 2026), including more than a decade at **GV Energy / ENGIE Soluções (2014–2025)** and independent consulting through **AXIONN since 2025**.
+The simulations below were completed on **9 December 2026**, before ANEEL's decision. They examine White Tariff parameters and demand-flexibility scenarios; they do not estimate the effects of the approved framework.
 
-This research line, developed since 2018, is grounded in practical energy consulting: assessing consumption and tariff suitability, optimizing contracts and energy costs, and working with metering, telemetry and billing for large consumers and multisite portfolios. The public studies extend that perspective to low-voltage consumers, distributed generation and storage, and the technical and economic implications for distribution networks.
+### 01 | Load profiles determine economic suitability
 
-Applications include comparative billing, load-management strategies, feasibility assessment of behind-the-meter resources and regulatory analysis. The published simulations are independent research, not client case files or studies issued by a former employer.
+In Technical Note II, **58.3% of the 499 profiles analyzed** had annual TE + TUSD charges at or below Conventional tariff charges, without changing demand timing. With a simulated shift of 15% of weekday peak-period energy to off-peak, the share rose to **77.6%**.
 
-[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
+![Scenarios shifting 0%, 5%, 10%, 15% and 20% of peak-period energy: respectively 291, 321, 359, 387 and 419 of 499 profiles at or below Conventional tariff charges.](./figures/tariff-scenarios-en.svg)
+
+*Scope:* equally weighted CTR representative profiles, constant total energy consumption, no distributed generation, excluding taxes, tariff flags and public-lighting charges. These shares describe the simulated profiles, not the national customer population.
+
+**Practical implication:** monthly consumption is an eligibility criterion, but understanding load profiles and customers' operational constraints is essential to assess tariff suitability and available flexibility.
+
+[Technical Note II: full methods and results](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+
+### 02 | Load-restoration duration also matters for networks
+
+Across 99 representative network curves, shifting 20% of peak-period energy into a two-hour window raised the original maximum in 37 curves with restoration starting at noon, compared with 67 at the start of nighttime off-peak. With restoration concentrated into 30 minutes, the counts increased to 93 and 91.
+
+![Network curves exceeding their original maximum, out of 99: two hours, 37 at noon and 67 at nighttime off-peak start; one hour, 62 and 76; 30 minutes, 93 and 91.](./figures/network-peak-sensitivity-en.svg)
+
+These are sensitivity results for representative curves, not evidence of actual feeder overload. [Technical Note I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) also presents an illustrative pump example in which equal tariff savings coincide with different circuit peaks.
+
+**Practical implication:** scheduling EV charging, storage and other flexible loads requires consideration of prices, local net load, asset constraints and the concentration of restored demand. This is relevant to tariff redesign under Cycle 2.
+
+[Methods, assumptions and limitations](./methodology.md)
+
+---
 
 ## Tarifa Hora Certa | Decision of 11 December 2026
 
@@ -38,35 +58,11 @@ The decision includes individual advance notice and at least three information-o
 
 ---
 
-## Independent research findings
+## Professional and consulting context
 
-The simulations below were completed on **9 December 2026**, before ANEEL's decision. They examine White Tariff parameters and demand-flexibility scenarios; they do not estimate the effects of the approved framework.
+My career at GV Energy / ENGIE Soluções (2014–2025) and independent consulting at AXIONN (since 2025) inform research on tariff suitability, cost optimization, demand management and distributed energy resources. The simulations are independent studies.
 
-### 01 | Load profiles determine economic suitability
-
-In Technical Note II, **58.3% of the 499 profiles analyzed** had annual TE + TUSD charges at or below Conventional tariff charges, without changing demand timing. With a simulated shift of 15% of weekday peak-period energy to off-peak, the share rose to **77.6%**.
-
-![Scenarios shifting 0%, 5%, 10%, 15% and 20% of peak-period energy: respectively 291, 321, 359, 387 and 419 of 499 profiles at or below Conventional tariff charges.](./figures/tariff-scenarios-en.svg)
-
-*Scope:* equally weighted CTR representative profiles, constant total energy consumption, no distributed generation, excluding taxes, tariff flags and public-lighting charges. These shares describe the simulated profiles, not the national customer population.
-
-**Practical implication:** monthly consumption is an eligibility criterion, but understanding load profiles and customers' operational constraints is essential to assess tariff suitability and available flexibility.
-
-[Technical Note II — full methods and results](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
-
-### 02 | Load-restoration duration also matters for networks
-
-Across 99 representative network curves, shifting 20% of peak-period energy into a two-hour window raised the original maximum in 37 curves with restoration starting at noon, compared with 67 at the start of nighttime off-peak. With restoration concentrated into 30 minutes, the counts increased to 93 and 91.
-
-![Network curves exceeding their original maximum, out of 99: two hours, 37 at noon and 67 at nighttime off-peak start; one hour, 62 and 76; 30 minutes, 93 and 91.](./figures/network-peak-sensitivity-en.svg)
-
-These are sensitivity results for representative curves, not evidence of actual feeder overload. [Technical Note I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) also presents an illustrative pump example in which equal tariff savings coincide with different circuit peaks.
-
-**Practical implication:** scheduling EV charging, storage and other flexible loads requires consideration of prices, local net load, asset constraints and the concentration of restored demand. This is relevant to tariff redesign under Cycle 2.
-
-[Methods, assumptions and limitations](./methodology.md)
-
----
+[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
 
 ## Publications | Research timeline
 
@@ -85,7 +81,7 @@ The full-text documents are in Portuguese. Technical Note I is dated **22 Novemb
 
 In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five entries as accepted and five as partially accepted.
 
-ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
+ANEEL cited my contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
 
 The acceptance count refers to entries, not individual recommendations. The decision reflects the work of ANEEL's technical teams and Board and the participatory regulatory process.
 
@@ -107,8 +103,5 @@ The [electricity-market and retail research area](https://github.com/engineer-in
 
 ## Copyright and permitted use
 
-**Copyright © 2026 Felipe Figueiró. All rights reserved.**
-
-Public access to this repository does not grant permission to reproduce, redistribute, adapt or commercially exploit original materials for which Felipe Figueiró holds the rights without prior written authorization, except as permitted by applicable law, GitHub's Terms of Service or an express license applicable to a specific work. Academic citation with proper attribution is welcome. Third-party materials, public data and co-authored works remain subject to their respective rights and terms.
-
-[Full copyright notice (English and Portuguese)](./COPYRIGHT.md)
+**Copyright © 2026 Felipe Figueiró. All rights reserved.** Academic citation with attribution is welcome.
+[Copyright and permitted use](./COPYRIGHT.md).
