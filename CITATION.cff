@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "Please cite this research index as indicated below. For individual findings, cite the original publication listed in CITATION.md."
+title: "Time-of-use tariffs, demand flexibility and distribution networks in Brazil"
+authors:
+  - family-names: "Figueiró"
+    given-names: "Felipe"
+    orcid: "https://orcid.org/0009-0004-5838-2555"
+url: "https://github.com/engineer-insight/brazil-time-of-use-tariffs"
+keywords:
+  - "electricity-tariffs"
+  - "time-of-use"
+  - "low-voltage"
+  - "demand-response"
+  - "distribution-networks"
+  - "energy-regulation"
+  - "electricity-markets"
+  - "brazil"
+  - "applied-research"
+  - "aneel"
+preferred-citation:
+  type: generic
+  title: "Time-of-use tariffs, demand flexibility and distribution networks in Brazil"
+  authors:
+    - family-names: "Figueiró"
+      given-names: "Felipe"
+      orcid: "https://orcid.org/0009-0004-5838-2555"
+  url: "https://github.com/engineer-insight/brazil-time-of-use-tariffs"

@@ -1,5 +1,7 @@
 # Como citar | Citation
 
+**Felipe Figueiró** · [ORCID](https://orcid.org/0009-0004-5838-2555) · [Metadados bibliográficos / Citation metadata](./CITATION.cff)
+
 [Pesquisa](./README.pt-BR.md) · [Fontes](./sources.md)
 
 **TCC PUCRS · 2020**
@@ -10,12 +12,18 @@ Figueiró, F. A. (2020). *Análise da curva de carga para otimização tarifári
 
 Figueiró, F. (2026, 8 de março). *Contribuição à Consulta Pública nº 46/2025: Modernização das Tarifas de Distribuição – Ciclo 1*. Contribuição técnica individual, 20 p., processo ANEEL 48500.034060/2025-88.
 
-**[Nota Técnica I · versão disponível, 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
+**[Nota Técnica I · 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p. Edição de 22/11/2026. Há versão posterior de 25/11/2026, não anexada aqui.
+Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p.
 
 **[Nota Técnica II · 2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 
 Figueiró, F. (2026, 9 de dezembro). *Hora Certa e participação da baixa tensão: sinal tarifário, horário de reposição e efeitos sobre a rede*. Nota técnica independente, revisão 3, 15 p.
 
 Para citar resultados específicos das notas de 2026, consulte a versão integral correspondente. Este repositório mantém o histórico de pesquisas e os links às referências.
+
+## Repositório | Research index
+
+Figueiró, F. (s.d./n.d.). *Time-of-use tariffs, demand flexibility and distribution networks in Brazil* [Índice de pesquisa / Research index]. GitHub. https://github.com/engineer-insight/brazil-time-of-use-tariffs
+
+Ao citar resultados, utilize a publicação original correspondente. Para citar o índice, informe a data de acesso e, quando pertinente, o link permanente do commit consultado. / Cite individual publications for research findings. For the index, record the access date and, where relevant, the permanent link to the consulted commit.

@@ -1,73 +1,104 @@
-# Tarifas horárias e flexibilidade do consumo no Brasil
+# Tarifas horárias, flexibilidade e redes de distribuição
 
-**Felipe Figueiró** · Pesquisa aplicada em engenharia elétrica · 2018–presente
+**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e mercado de energia · Desde 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-[English](./README.md) · [Felipe Figueiró](https://github.com/engineer-insight) · [Metodologia](./methodology.pt-BR.md) · [Fontes](./sources.md)
+**Português** · [English](./README.md)
 
-A escolha tarifária depende da curva de carga de cada consumidor. Há situações em que a mudança de modalidade já reduz a conta, enquanto outras exigem alterações de rotina ou continuam desfavoráveis. Para a rede, o resultado também depende de quando e como o consumo é transferido.
+[Publicações](./publications/README.md) · [Metodologia](./methodology.pt-BR.md) · [Participação regulatória](./regulatory-record.pt-BR.md) · [Fontes](./sources.md) · [Como citar](./CITATION.md)
 
-Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplicações em unidades comerciais e passou a incorporar geração distribuída, baterias, tipologias de redes e diferentes formas de resposta da demanda.
+![Pesquisa de 2026: 499 perfis de consumo em 12 concessões e 99 redes-tipo.](./figures/research-overview-pt.svg)
 
-## Evolução da pesquisa
+Como a estrutura tarifária altera a conta de energia e em que condições a mudança dos horários de consumo também beneficia a rede? Essa questão orienta meus estudos desde 2018. A pesquisa conecta engenharia elétrica, economia da energia e regulação, com aplicações em gestão de consumo, flexibilidade e novos serviços na baixa tensão.
 
-| Período | Trabalho | Escopo |
-| --- | --- | --- |
-| **2018** | Início dos estudos sistemáticos | Curvas de carga e otimização tarifária de consumidores de baixa tensão. |
-| **2020** | [TCC de Engenharia Elétrica, PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais de seis ramos, atendidas por pelo menos seis distribuidoras. Quatro unidades apresentaram resultado favorável à Tarifa Branca. |
-| **Mar. 2026** | [Contribuição à CP 46/2025 da ANEEL](./consultation-cp46-2025.pt-BR.md) | Propostas sobre aderência tarifária, proteção na transição, três ciclos informativos e resposta efetiva do consumidor. |
-| **Nov. 2026** | [NT Conjunta nº 14/2026 da ANEEL](./regulatory-record.pt-BR.md) | Referências nominais à contribuição nos itens 127, 146 e 203, antes das duas notas independentes. |
-| **Nov. 2026** | [*Tarifa Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I (22/11)](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
-| **Dez. 2026** | [*Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
+## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
 
-[TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Referências](./CITATION.md)
+A Diretoria da ANEEL aprovou a ampliação da aplicação da tarifa horária na baixa tensão. Pelo critério de consumo, o público-alvo estimado é de **5,8 milhões de unidades consumidoras até 2031**. A denominação regulatória Tarifa Branca permanece, enquanto Hora Certa é o nome utilizado na comunicação ao consumidor.
 
-## O que mostram as simulações de 2026
+| Etapa | Consumo médio mensal de referência |
+| :--- | ---: |
+| Abril de 2028 | ≥ 1.800 kWh |
+| Abril de 2029 | ≥ 1.000 kWh |
+| Abril de 2031 | ≥ 500 kWh |
 
-Na Nota II, refaturei **499 perfis de consumidores** na Convencional e na Branca, primeiro mantendo o horário original de consumo e depois deslocando parte da energia utilizada na ponta. O consumo anual de cada perfil foi mantido.
+A mudança inclui notificação individualizada e pelo menos três ciclos de faturamento informativo, sem efeito financeiro, para as unidades alcançadas por essas etapas. No Ciclo 2, as distribuidoras deverão apresentar propostas de adequação da estrutura tarifária em 120 dias da entrada em vigor da resolução.
 
-![Número de perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocar 0%, 5%, 10%, 15% ou 20% da energia de ponta dos dias úteis.](./figures/tariff-scenarios-pt.svg)
+[**Consultar a decisão da ANEEL**](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) · [Voto da relatora](https://www2.aneel.gov.br/aplicacoes/noticias_area/arquivos/6rpe2026-item01-48500.034060-2025-88.pdf) · [Registro da participação](./regulatory-record.pt-BR.md)
 
-| Energia da ponta deslocada | Perfis com custo igual ou inferior à Convencional |
-| --- | ---: |
-| 0% | 291 de 499 |
-| 5% | 321 de 499 |
-| 10% | 359 de 499 |
-| 15% | 387 de 499 |
-| 20% | 419 de 499 |
+*Fonte: voto de 11/12/2026, §§ 323 e 352–354 e dispositivo IV. O quadro resume o enquadramento por consumo; outras regras, exceções e transições devem ser consultadas na documentação oficial.*
 
-Com a rotina original, **291 perfis** apresentaram custo de TE e TUSD igual ou inferior ao da Convencional. Com deslocamento de 15% da energia da ponta, passaram a ser **387**. São perfis representativos com pesos iguais, sob preços da Tarifa Branca, sem geração própria no cenário principal e antes de tributos e bandeiras.
+---
 
-### Economia na conta e efeito sobre a rede
+## Resultados da pesquisa independente
 
-O mesmo deslocamento de energia pode produzir resultados diferentes na rede. No ensaio com **99 redes-tipo**, transferir 20% da energia da ponta para uma janela de duas horas levou **37 curvas** a superar sua máxima original quando a reposição ocorreu entre 12h e 14h. No início do fora de ponta noturno, foram **67**.
+As simulações abaixo foram concluídas em **9 de dezembro de 2026**, antes da deliberação da ANEEL. Avaliam parâmetros da Tarifa Branca e cenários de flexibilidade; não estimam os efeitos da decisão aprovada.
 
-Ao concentrar essa energia em apenas 30 minutos, as contagens passaram a **93** e **91**, respectivamente. A duração da reposição altera tanto quanto o horário escolhido.
+### 01 | O perfil de consumo determina a aderência econômica
 
-![Redes-tipo acima da máxima original após deslocar 20% da energia da ponta, conforme janelas de reposição de duas horas, uma hora e 30 minutos. Nota Técnica II (2026).](./figures/network-peak-sensitivity-pt.svg)
+Na Nota Técnica II, **58,3% dos 499 perfis analisados** apresentaram custo anual de TE + TUSD igual ou inferior ao da Convencional, sem alteração dos horários. Com deslocamento simulado de 15% da energia da ponta dos dias úteis para o fora de ponta, o resultado passou para **77,6%**.
 
-A Nota I apresenta um exemplo mais direto. Uma bomba deslocada da ponta para o meio-dia ou para a noite gera a mesma economia de R$ 11,37 por dia útil, mas a máxima do circuito ilustrativo fica em **33 kW ao meio-dia** e **38 kW à noite**, ante **35 kW** na operação original.
+![Cenários de 0%, 5%, 10%, 15% e 20% da energia de ponta deslocada: respectivamente 291, 321, 359, 387 e 419 dos 499 perfis com custo igual ou menor que na Convencional.](./figures/tariff-scenarios-pt.svg)
 
-## Pesquisa e contribuição regulatória
+*Escopo:* perfis CTR com pesos iguais, consumo total constante, sem MMGD, antes de tributos, bandeiras e iluminação pública. Os percentuais descrevem os perfis simulados, não a população brasileira de consumidores.
 
-A contribuição à [CP 46/2025](./consultation-cp46-2025.pt-BR.md), apresentada em março de 2026, antecipou a discussão sobre adequação econômica por perfil de consumo, informação individual e medição de resposta. Em novembro, a ANEEL registrou a participação nos itens **127, 146 e 203** da sua Nota Técnica Conjunta nº 14/2026. O item 203 reproduz parte da proposta de diagnóstico individual. A decisão de dezembro incorporou contas informativas por pelo menos três ciclos, entre outros mecanismos da transição.
+**Implicação prática:** o consumo mensal é um critério de enquadramento, mas conhecer a curva de carga e as restrições de cada consumidor é essencial para avaliar a conveniência da tarifa e a flexibilidade disponível.
 
-[Consultar o registro documental e os trechos da ANEEL](./regulatory-record.pt-BR.md)
+[Nota Técnica II — metodologia e resultados completos](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
 
-## Aplicações
+### 02 | A duração da reposição também importa para a rede
 
-Os resultados reforçam a importância de comparar tarifas usando o perfil real de consumo e de testar quais cargas podem mudar de horário sem afetar a operação. Para as distribuidoras, a análise precisa considerar simultaneidade, duração e condições locais da rede. Na modernização tarifária, informações individualizadas e medição da resposta permitem acompanhar esses efeitos.
+Em 99 redes-tipo, a transferência de 20% da energia de ponta para uma janela de duas horas elevou a máxima original em 37 curvas com reposição a partir de 12h e em 67 no início do fora de ponta noturno. Quando a reposição se concentrou em 30 minutos, as contagens passaram a 93 e 91.
 
-As Notas I e II foram concluídas antes da aprovação da Tarifa Hora Certa em **11 de dezembro de 2026**. Suas simulações utilizam os preços da Branca e as hipóteses regulatórias examinadas em cada data, servindo como referência para análise, não como recálculo das regras finais.
+![Redes-tipo acima da máxima original, em 99 curvas: em duas horas, 37 ao meio-dia e 67 no início noturno; em uma hora, 62 e 76; em 30 minutos, 93 e 91.](./figures/network-peak-sensitivity-pt.svg)
 
-## Trabalhos completos
+São resultados de sensibilidade de curvas representativas, não constatações de sobrecarga em alimentadores reais. A [Nota Técnica I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) apresenta também um exemplo ilustrativo com uma bomba, no qual a mesma economia tarifária acompanha máximas diferentes.
 
-- [TCC de Engenharia Elétrica, PUCRS (2020)](https://hdl.handle.net/10923/27902)
-- [Contribuição técnica à CP 46/2025, março de 2026](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
-- [Nota Técnica I, versão de 22 de novembro de 2026](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
-- [Nota Técnica II, revisão 3, 9 de dezembro de 2026](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+**Implicação prática:** programar recarga de veículos, armazenamento e outras cargas flexíveis exige avaliar simultaneamente os preços, a carga líquida local, os limites dos ativos e a concentração da retomada. Essa é uma questão relevante para o redesenho tarifário no Ciclo 2.
 
-[Publicações e versões](./publications/README.md) · [Como citar](./CITATION.md)
+[Metodologia, premissas e limitações](./methodology.pt-BR.md)
 
-## Material de pesquisa
+---
 
-[Metodologia e premissas](./methodology.pt-BR.md) · [Bases e datas de referência](./sources.md) · [Participação regulatória](./regulatory-record.pt-BR.md) · [Como citar](./CITATION.md)
+## Publicações | Evolução da pesquisa
+
+| Data | Documento | Escopo |
+| :--- | :--- | :--- |
+| **2020** | [TCC de Engenharia Elétrica · PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais multisite; quatro com viabilidade econômica na Tarifa Branca. |
+| **08 mar 2026** | [Contribuição à CP ANEEL 46/2025](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | Aderência tarifária, informação, transição e monitoramento da resposta. |
+| **22 nov 2026** | [Nota Técnica I](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 perfis B3, deslocamento de carga, geração distribuída e armazenamento. |
+| **09 dez 2026** | [Nota Técnica II · revisão 3](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 perfis, 12 concessões e 99 redes-tipo. |
+
+Os documentos estão em português. A Nota Técnica I é datada de **22/11/2026**.
+
+[**Acessar a biblioteca de publicações**](./publications/README.md)
+
+## Participação regulatória | CP 46/2025
+
+Em março de 2026, apresentei contribuição individual à consulta pública da ANEEL, abrangendo os sete temas. O relatório de análise das contribuições (RAC, IDs 546–555) classificou cinco registros como aceitos e cinco como parcialmente aceitos.
+
+A **NT Conjunta nº 14/2026**, no § 203, destaca a contribuição sobre comunicação individualizada; o § 204 utiliza essa fundamentação para orientar as mensagens conforme o perfil. A diretriz aparece no § 308, VII e VIII, do voto da relatora.
+
+O acolhimento é contabilizado por registro, não por recomendação individual. A decisão resulta do trabalho das equipes técnicas, da Diretoria e do processo participativo.
+
+[**Consultar o registro documental e as referências**](./regulatory-record.pt-BR.md) · [Contribuição original em PDF](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
+
+## Continuidade da pesquisa
+
+A agenda de investigação inclui a resposta efetiva da demanda, a calibragem dos postos tarifários, a integração de recursos energéticos distribuídos e as oportunidades de flexibilidade na abertura da baixa tensão.
+
+A pesquisa tarifária conecta-se também à [investigação sobre a operação e a flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md). A Nota I, pp. 11 e 14, contém gráfico da carga residual baseado em dados do ONS e referência ao trabalho em desenvolvimento. O manuscrito permanece reservado.
+
+A [linha de pesquisa sobre mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) investiga questões complementares de abertura, comercialização e decisões do consumidor. As três linhas relacionam sinais de preço, restrições do consumidor e da rede, flexibilidade do sistema e organização do mercado.
+
+[Portfólio integrado de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md)
+
+[Metodologia](./methodology.pt-BR.md) · [Bases e datas de referência](./sources.md) · [Como citar](./CITATION.md) · [Perfil de Felipe Figueiró](https://github.com/engineer-insight)
+
+---
+
+## Direitos autorais e condições de uso
+
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.**
+
+O acesso público a este repositório não concede autorização para reproduzir, redistribuir, adaptar ou explorar comercialmente os materiais originais cujos direitos pertençam a Felipe Figueiró sem autorização prévia e por escrito, ressalvados os usos permitidos pela legislação aplicável, pelos Termos de Serviço do GitHub ou por licença expressa aplicável a determinada obra. Citações acadêmicas com a devida atribuição são bem-vindas. Materiais de terceiros, dados públicos e obras em coautoria permanecem sujeitos aos respectivos direitos e condições.
+
+[Aviso completo de direitos autorais (português e inglês)](./COPYRIGHT.md)

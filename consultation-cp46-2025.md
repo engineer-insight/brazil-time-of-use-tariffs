@@ -3,7 +3,7 @@
 **Felipe Figueiró** · 8 March 2026 · 20 pages  
 **ANEEL Public Consultation 46/2025** · Case 48500.034060/2025-88
 
-[**Read the original 20-page submission (PDF, Portuguese)**](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Research overview](./README.md) · [Português](./consultation-cp46-2025.pt-BR.md) · [ANEEL documentary record](./regulatory-record.pt-BR.md)
+[**Read the original 20-page submission (PDF, Portuguese)**](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Research overview](./README.md) · [Português](./consultation-cp46-2025.pt-BR.md) · [ANEEL documentary record](./regulatory-record.md)
 
 ## Research position
 
