@@ -26,6 +26,8 @@ Na análise de um perfil residencial ilustrativo de cerca de **1.523 kWh/mês**,
 
 ## Registro na ANEEL
 
+O RAC da CP 46/2025 registra dez entradas em nome de Felipe Figueiró, cinco aceitas e cinco parcialmente aceitas. [Consultar as respostas oficiais por ID](./rac-cp46-2025.pt-BR.md) e a [síntese de seu alcance](./regulatory-record.pt-BR.md).
+
 Na [Nota Técnica Conjunta nº 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf), a agência registra a contribuição em três pontos:
 
 | Item da NT 14/2026 | Registro |

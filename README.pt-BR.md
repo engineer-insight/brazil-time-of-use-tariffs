@@ -75,6 +75,8 @@ Os documentos estão em português. A Nota Técnica I é datada de **22/11/2026*
 
 Em março de 2026, apresentei contribuição individual à consulta pública da ANEEL, abrangendo os sete temas. O relatório de análise das contribuições (RAC, IDs 546–555) classificou cinco registros como aceitos e cinco como parcialmente aceitos.
 
+Entre os registros aceitos estão a explicitação da compensação de créditos de MMGD por posto (ID 554), a calibragem do sinal tarifário (ID 549) e a comunicação com faturamento informativo (IDs 550 e 553). A incorporação de novas tecnologias e armazenamento recebeu aceite parcial (ID 555). [Respostas oficiais do RAC, IDs 546–555](./rac-cp46-2025.pt-BR.md).
+
 A **NT Conjunta nº 14/2026**, no § 203, destaca a contribuição sobre comunicação individualizada; o § 204 utiliza essa fundamentação para orientar as mensagens conforme o perfil. A diretriz aparece no § 308, VII e VIII, do voto da relatora.
 
 O acolhimento é contabilizado por registro, não por recomendação individual. A decisão resulta do trabalho das equipes técnicas, da Diretoria e do processo participativo.
