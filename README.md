@@ -60,11 +60,13 @@ The decision includes individual advance notice and at least three information-o
 
 ---
 
-## Professional and consulting context
+## Investment decisions
 
-My career at GV Energy / ENGIE Soluções (2014–2025) and independent consulting at AXIONN (since 2025) inform research on tariff suitability, cost optimization, demand management and distributed energy resources. The simulations are independent studies.
+How much can customers save by rescheduling demand before buying a battery? In Technical Note II, I simulated investment after shifting part of the load. At an upfront cost of BRL 12,000, 2 of 12 commercial profiles with solar generation had positive net present value over 15 years. At BRL 13,200, none did. The simulation included tariff arbitrage only and used a 6% real annual discount rate.
 
-[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
+[Financial assumptions](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) · [Technical Note II, p. 12](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+
+[Projects by Felipe Figueiró](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) · [Regulatory submissions](https://github.com/engineer-insight/engineer-insight/blob/main/regulatory/README.md)
 
 ## Publications | Research timeline
 

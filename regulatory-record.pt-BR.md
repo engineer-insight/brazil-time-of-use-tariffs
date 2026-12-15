@@ -21,7 +21,7 @@ Em **8 de março de 2026**, apresentei contribuição técnica individual sobre 
 
 ## Resultado da análise das contribuições
 
-O RAC da CP 46/2025 (aba RAC, IDs 546–555) registra dez registros em nome de Felipe Figueiró, abrangendo os sete temas da consulta. Cinco foram classificadas como aceitas e cinco como parcialmente aceitas. Esses registros podem reunir várias propostas; o resultado não significa adoção integral de todas as recomendações nem atribuição exclusiva da decisão.
+O RAC da CP 46/2025 (aba RAC, IDs 546–555) reúne dez registros em nome de Felipe Figueiró, abrangendo os sete temas da consulta. Cinco foram classificados como aceitos e cinco como parcialmente aceitos. Esses registros podem reunir várias propostas; o resultado não significa adoção integral de todas as recomendações nem atribuição exclusiva da decisão.
 
 **Referência para conferência:** `CP046_RAC_vSEI.xlsx`, aba RAC, linhas 547–556, IDs 546–555, colunas A, B, G, H, J e K. Aceitas: 548, 549, 550, 553 e 554. Parcialmente aceitas: 546, 547, 551, 552 e 555. Transcrição da análise documental de 11/12/2026; a unidade de contagem é o registro do RAC, não cada recomendação.
 

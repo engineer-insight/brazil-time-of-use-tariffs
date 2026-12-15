@@ -42,7 +42,7 @@ São resultados de sensibilidade de curvas representativas, não constatações 
 
 ## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
 
-A contribuição individual à CP 46/2025 foi citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026. O RAC registrou cinco registros aceitos e cinco parcialmente aceitos (IDs 546–555), e o voto documenta a comunicação individualizada. [Rastreabilidade documental e alcance da contribuição](./regulatory-record.pt-BR.md).
+A contribuição individual à CP 46/2025 foi citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026. O RAC classificou cinco registros como aceitos e cinco como parcialmente aceitos (IDs 546–555), e o voto documenta a comunicação individualizada. [Rastreabilidade documental e alcance da contribuição](./regulatory-record.pt-BR.md).
 
 A Diretoria da ANEEL aprovou a ampliação da aplicação da tarifa horária na baixa tensão. Pelo critério de consumo, o público-alvo estimado é de **5,8 milhões de unidades consumidoras até 2031**. A denominação regulatória Tarifa Branca permanece, enquanto Hora Certa é o nome utilizado na comunicação ao consumidor.
 
@@ -60,11 +60,13 @@ A mudança inclui notificação individualizada e pelo menos três ciclos de fat
 
 ---
 
-## Contexto profissional e consultoria
+## Aplicação em decisões de investimento
 
-Minha trajetória na GV Energy / ENGIE Soluções (2014–2025) e na consultoria independente pela AXIONN (desde 2025) fundamenta a pesquisa sobre aderência tarifária, otimização de custos, gestão do consumo e recursos energéticos distribuídos. As simulações são estudos independentes.
+Antes de comprar uma bateria, quanto se pode economizar apenas mudando o horário de consumo? No ensaio da Nota Técnica II, simulei o investimento após o reagendamento de parte da carga. Com investimento inicial de R$ 12 mil, 2 de 12 perfis comerciais com geração solar apresentaram VPL positivo em 15 anos. A R$ 13,2 mil, nenhum. O resultado considera apenas arbitragem tarifária e taxa real de desconto de 6% ao ano.
 
-[Trajetória profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md#trajetória-profissional-e-entregas) · [Consultoria AXIONN](https://axionnenergia.com/sobre)
+[Premissas do ensaio financeiro](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) · [Nota Técnica II, p. 12](./publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)
+
+[Projetos de Felipe Figueiró](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Contribuições regulatórias](https://github.com/engineer-insight/engineer-insight/blob/main/regulatory/README.pt-BR.md)
 
 ## Publicações | Evolução da pesquisa
 
