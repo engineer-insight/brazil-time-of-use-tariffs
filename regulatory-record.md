@@ -21,7 +21,9 @@ On **8 March 2026**, I submitted an individual technical contribution on automat
 
 ## Assessment of contributions
 
-The consultation's contributions assessment report (RAC, RAC sheet, IDs 546–555) records ten entries attributed to Felipe Figueiró across the seven consultation topics. Five entries were accepted and five partially accepted. An entry can contain several proposals; these classifications do not establish full adoption of every recommendation or exclusive authorship of the decision.
+The consultation's contributions assessment report (RAC, RAC sheet, IDs 546–555) records ten contribution records attributed to Felipe Figueiró across the seven consultation topics. Five entries were accepted and five partially accepted. An entry can contain several proposals; these classifications do not establish full adoption of every recommendation or exclusive authorship of the decision.
+
+**Audit reference:** `CP046_RAC_vSEI.xlsx`, RAC worksheet, rows 547–556, IDs 546–555, columns A, B, G, H, J and K. Accepted: 548, 549, 550, 553 and 554. Partially accepted: 546, 547, 551, 552 and 555. Transcribed from the documentary review dated 11 December 2026; the counting unit is a contribution record, not an individual recommendation.
 
 | Area | Documented outcome |
 | :--- | :--- |
