@@ -85,9 +85,9 @@ The full-text documents are in Portuguese. Technical Note I is dated **22 Novemb
 
 In March 2026, I submitted an individual contribution covering the seven consultation topics. The contributions assessment report (RAC, IDs 546–555) classified five contribution records as accepted and five as partially accepted.
 
-ANEEL cited my contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. ANEEL's **Joint Technical Note 14/2026**, paragraph 203, highlights the contribution on individualized communication. Paragraph 204 uses that reasoning to guide messages according to each customer's profile. The approach appears in paragraph 308, VII and VIII, of the rapporteur's vote.
+ANEEL cited my submission in **items 127, 146 and 203** of Joint Technical Note 14/2026. Items 203 and 204 address how to tailor communication to each customer’s consumption profile. The rapporteur’s vote covers this approach in paragraph 308, VII and VIII.
 
-The acceptance count refers to entries, not individual recommendations. The decision reflects the work of ANEEL's technical teams and Board and the participatory regulatory process.
+The RAC counts entries. Each entry may contain several recommendations.
 
 [**Read the documentary record and references**](./regulatory-record.md) · [Original submission (PDF, Portuguese)](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 

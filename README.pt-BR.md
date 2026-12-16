@@ -85,9 +85,9 @@ Os documentos estão em português. A Nota Técnica I é datada de **22/11/2026*
 
 Em março de 2026, apresentei contribuição individual à consulta pública da ANEEL, abrangendo os sete temas. O relatório de análise das contribuições (RAC, IDs 546–555) classificou cinco registros como aceitos e cinco como parcialmente aceitos.
 
-A NT Conjunta nº 14/2026 registra a contribuição nos itens **127, 146 e 203**. A **NT Conjunta nº 14/2026**, no § 203, destaca a contribuição sobre comunicação individualizada; o § 204 utiliza essa fundamentação para orientar as mensagens conforme o perfil. A diretriz aparece no § 308, VII e VIII, do voto da relatora.
+A Nota Técnica Conjunta nº 14/2026 cita minha contribuição nos itens **127, 146 e 203**. Os itens 203 e 204 tratam da comunicação individualizada conforme o perfil de consumo. A diretriz aparece no § 308, VII e VIII, do voto da relatora.
 
-O acolhimento é contabilizado por registro, não por recomendação individual. A decisão resulta do trabalho das equipes técnicas, da Diretoria e do processo participativo.
+O RAC contabiliza os registros analisados. Cada registro pode reunir várias recomendações.
 
 [**Consultar o registro documental e as referências**](./regulatory-record.pt-BR.md) · [Contribuição original em PDF](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
