@@ -1,32 +1,32 @@
-# Technical contribution to ANEEL Public Consultation 46/2025
+# Technical submission to ANEEL Public Consultation 46/2025
 
-**Felipe Figueiró** · 8 March 2026 · 20 pages  
-**ANEEL Public Consultation 46/2025** · Case 48500.034060/2025-88
+**Felipe Figueiró · 8 March 2026 · ANEEL case 48500.034060/2025-88**
 
-[**Read the original 20-page submission (PDF, Portuguese)**](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Research overview](./README.md) · [Português](./consultation-cp46-2025.pt-BR.md) · [ANEEL documentary record](./regulatory-record.md)
+[Full submission, 20 pages in Portuguese](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | [Tariff research](./README.md) | [Português](./consultation-cp46-2025.pt-BR.md) | [ANEEL’s assessment](./regulatory-record.md)
 
 ## Research position
 
-The contribution supported extending time-of-use pricing to low-voltage consumers while emphasizing that **monthly energy consumption indicates size, not tariff suitability or demand flexibility**. Two customers with the same kWh total may face different outcomes because their load profiles and operational constraints differ.
+Monthly consumption can determine which customers enter a time-of-use tariff. Whether they save depends on when they use electricity. In my [2020 engineering thesis at PUCRS](https://hdl.handle.net/10923/27902), I found that four of the 12 commercial sites I studied would benefit from the White Tariff.
 
-The submitted report drew on [undergraduate research published at PUCRS in 2020](https://hdl.handle.net/10923/27902), historical White-tariff adoption and illustrative simulations using conventional, White and experimental Hour-Certain pricing in the Energisa Sul-Sudeste area.
+For the consultation, I modelled a household using **1,522.6 kWh per month** in Energisa Sul-Sudeste’s service area. I held the consumption schedule constant and applied three pricing structures. Estimated monthly costs were BRL 1,135.50 under the Conventional tariff, BRL 1,172.67 under the White Tariff and BRL 978.40 under Energisa’s experimental Hora Certa tariff. Prices alone accounted for the difference. [Table 2, p. 11](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
-Eight recommendations covered: transparent and segmented monitoring; phased expansion subject to field evidence; individual comparative bills and at least three information-only billing cycles; consumer-friendly communication and simulators; recognition of differences between eligibility and actual suitability; specific treatment of distributed generation and batteries; tariff recalibration; and assessment of **measured behavior**, rather than automatic enrolment alone.
+## Recommendations
+
+The eight recommendations on pages 3 and 4 address four decisions.
+
+| Decision | Proposal |
+| :--- | :--- |
+| How should ANEEL measure demand response? | Publish indicators by customer class, consumption band and utility from the first cycle. Measure how much consumption shifted to another time. |
+| When should enrolment expand? | Assess the first stage before extending enrolment to the 600 kWh per month threshold I examined. Distinguish customers who qualify from those who would save. |
+| What should customers see? | Compare bills over three cycles using metered data, explain the effect for each customer and make simulators available before billing changes. |
+| How should the rules evolve? | Specify how to account for distributed generation and storage. Review time-band prices as the first field results become available. |
 
 ## Documentary record at ANEEL
 
-[Joint Technical Note 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf) names Felipe Figueiró at:
-
-- [**Item 127, PDF page 25**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=25), on short-run price elasticity and heterogeneous response.
-- [**Item 146, PDF page 28**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=28), among contributors favoring *Tarifa Hora Certa* as a consumer-facing name.
-- [**Item 203, PDF page 39**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39), explicitly highlighting and quoting the contribution about individualized bill comparisons and consumer-profile classification.
-
-On **11 December 2026**, ANEEL approved the new tariff framework with individual advance notice and at least three information-only comparative billing cycles. These measures are consistent with proposals in the submission. The approved measures include individualized communication; the proposed formal classification is distinct from that requirement.
-
-[ANEEL — decision summary, 11 December 2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
+[Joint Technical Note 14/2026, p. 39, paragraphs 203–204](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) highlights my proposal for individual customer communications. My [summary of ANEEL’s assessment by entry](./regulatory-record.md) shows which recommendations the technical staff accepted and where they took a different approach. For instance, the [decision of 11 December 2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) set a rollout schedule that reaches 500 kWh per month in April 2031.
 
 ## Research sequence
 
-**2020 PUCRS project → March 2026 consultation submission → November 2026 ANEEL analysis → independent Technical Notes I and II in November/December 2026 → December 2026 regulatory approval.**
+In November and December 2026, I examined the effects of shifting consumption on customer costs and network peaks in [Technical Notes I and II](./publications/README.md). ANEEL cited the earlier March submission.
 
-The cited consultation submission predates the two independent technical notes. The ANEEL process documents participation and substantive consideration, rather than exclusive authorship of the final regulatory decision.
+[Sources and documents](./sources.md)

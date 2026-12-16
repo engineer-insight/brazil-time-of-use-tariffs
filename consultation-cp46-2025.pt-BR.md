@@ -1,47 +1,32 @@
 # Contribuição técnica à CP 46/2025
 
-**Felipe Figueiró** · 8 de março de 2026 · 20 páginas  
-**Consulta Pública ANEEL nº 46/2025** · Processo 48500.034060/2025-88
+**Felipe Figueiró · 8 de março de 2026 · Processo ANEEL 48500.034060/2025-88**
 
-[**Ler a contribuição integral em PDF**](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Pesquisa tarifária](./README.pt-BR.md) · [English](./consultation-cp46-2025.md) · [Referência na documentação da ANEEL](./regulatory-record.pt-BR.md)
+[Contribuição integral, 20 páginas](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | [Pesquisa tarifária](./README.pt-BR.md) | [English](./consultation-cp46-2025.md) | [Análise da ANEEL](./regulatory-record.pt-BR.md)
 
 ## Proposta apresentada
 
-A contribuição defendeu a modernização tarifária da baixa tensão, com atenção às diferenças entre curvas de carga. **Consumo mensal identifica o porte da unidade, mas a aderência econômica depende do horário de consumo e da possibilidade de mudar a rotina.** A mudança de tarifa pode alterar a fatura mesmo sem mudança efetiva de comportamento.
+O consumo mensal permite definir quais unidades entram na tarifa horária. Para saber quem economiza, é preciso conhecer os horários de uso da energia. Essa distinção surgiu no [TCC da PUCRS, de 2020](https://hdl.handle.net/10923/27902), em que identifiquei vantagem na Tarifa Branca em quatro das 12 unidades comerciais analisadas.
 
-O documento aproveitou resultados do [TCC de Engenharia Elétrica na PUCRS (2020)](https://hdl.handle.net/10923/27902), examinou a baixa adesão à Tarifa Branca e apresentou simulações com curvas e preços da Energisa Sul-Sudeste, incluindo o desenho experimental da Hora Certa.
+Na consulta pública, simulei uma curva residencial de **1.522,6 kWh/mês** na área da Energisa Sul-Sudeste. Mantive os horários de consumo e apliquei três estruturas de preço. O custo mensal estimado foi de R$ 1.135,50 na Convencional, R$ 1.172,67 na Branca e R$ 978,40 no modelo experimental Hora Certa da Energisa. A diferença veio exclusivamente dos preços. [Tabela 2, p. 11](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
 ## Propostas regulatórias
 
-A contribuição apresenta oito aperfeiçoamentos agrupados em quatro frentes:
+As oito recomendações das páginas 3 e 4 tratam de quatro decisões.
 
-| Frente | Propostas |
-| --- | --- |
-| **Acompanhamento** | Monitoramento público por classe, consumo e distribuidora; avaliação da resposta efetiva, não apenas do número de unidades enquadradas. |
-| **Entrada gradual** | Expansão condicionada a evidências de campo e reconhecimento da diferença entre elegibilidade e aderência. |
-| **Informação ao consumidor** | Comparação automática das contas, três ciclos de faturamento informativo, simuladores e diagnóstico individual de economia, neutralidade ou sobrecusto. |
-| **Evolução do desenho** | Tratamento específico de GD, MMGD e baterias, revisão da calibragem tarifária e incorporação de cargas flexíveis aos testes de resposta. |
-
-Na análise de um perfil residencial ilustrativo de cerca de **1.523 kWh/mês**, o documento compara Convencional, Branca e tarifa experimental. O resultado mostra como a distribuição do consumo entre horários pode alterar a conta, mesmo sem mudança de rotina. A comparação é própria do ensaio apresentado na contribuição, com seus parâmetros de 2025.
+| Decisão | Proposta |
+| :--- | :--- |
+| Como medir a resposta à tarifa? | Publicar indicadores por classe, faixa de consumo e distribuidora desde o primeiro ciclo. Medir quanto do consumo mudou de horário. |
+| Quando ampliar o público? | Avaliar a primeira etapa antes de avançar para a faixa de 600 kWh/mês que examinei na contribuição. Distinguir quem atende ao critério de entrada de quem se beneficia da tarifa. |
+| O que mostrar ao consumidor? | Comparar as contas durante três ciclos com dados medidos, explicar o efeito individual e disponibilizar simuladores antes da cobrança. |
+| Como ajustar as regras? | Especificar o tratamento da geração distribuída e do armazenamento. Rever os preços por horário à luz dos primeiros resultados em campo. |
 
 ## Registro na ANEEL
 
-Na [Nota Técnica Conjunta nº 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf), a agência registra a contribuição em três pontos:
-
-| Item da NT 14/2026 | Registro |
-| --- | --- |
-| [**127**, página 25](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=25) | Felipe Figueiró é citado no debate sobre elasticidade da demanda e limitações de resposta no curto prazo. |
-| [**146**, página 28](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=28) | Seu nome consta entre os participantes que defenderam a comunicação sob a denominação Tarifa Hora Certa, adotada posteriormente. |
-| [**203**, página 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) | A agência destaca nominalmente sua contribuição e reproduz trecho sobre diagnóstico individual e classificação de perfis após o faturamento informativo. |
-
-A aprovação de **11 de dezembro de 2026** estabeleceu notificação individual e pelo menos três ciclos de comparação informativa antes da cobrança. Esses mecanismos estão alinhados a propostas presentes na contribuição. A decisão prevê comunicação individualizada conforme o impacto da tarifa; a classificação formal sugerida na contribuição constitui uma proposta distinta.
-
-[ANEEL — explicação das regras aprovadas em 11/12/2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
+A [Nota Técnica Conjunta nº 14/2026, p. 39, §§ 203–204](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) destaca minha proposta de comunicação individual. O [relatório da consulta, resumido por registro](./regulatory-record.pt-BR.md), mostra o que a equipe acolheu e em que pontos manteve uma solução diferente. Para a expansão, por exemplo, a [decisão de 11 de dezembro de 2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) definiu um calendário que chega a 500 kWh/mês em abril de 2031.
 
 ## Continuidade da pesquisa
 
-A sequência documental é **TCC PUCRS (2020) → contribuição à CP 46/2025 (março de 2026) → análise da ANEEL (novembro de 2026) → Notas Técnicas I e II (novembro e dezembro de 2026) → decisão regulatória (11 de dezembro de 2026)**.
+Em novembro e dezembro de 2026, examinei nas [Notas Técnicas I e II](./publications/README.md) como o deslocamento de carga afeta o custo para o consumidor e a potência máxima nas redes. A contribuição citada pela ANEEL é o documento de março.
 
-A contribuição foi apresentada **antes** das notas independentes, que ampliaram os cenários econômicos e operacionais. A participação é documentada na análise da ANEEL; as decisões da agência resultam do processo regulatório e do conjunto das manifestações.
-
-[Referências bibliográficas e documentos](./sources.md)
+[Fontes e documentos](./sources.md)
