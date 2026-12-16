@@ -1,6 +1,6 @@
-# Tarifas horárias, flexibilidade e redes de distribuição
+# ![Tarifas horárias, flexibilidade e redes de distribuição | Felipe Figueiró](./assets/header-pt.svg)
 
-**Felipe Figueiró · Engenheiro eletricista e consultor em energia · Setor elétrico desde 2014 · Pesquisa tarifária desde 2018** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+Flexibilidade da demanda e redes de distribuição no Brasil · Pesquisa tarifária desde 2018 · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md)
 
