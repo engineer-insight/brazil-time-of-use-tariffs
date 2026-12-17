@@ -22,7 +22,11 @@ Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquis
 
 Figueiró, Felipe. *Hora Certa e participação da baixa tensão: sinal tarifário, horário de reposição e efeitos sobre a rede*. Nota técnica independente, **9 de dezembro de 2026**, revisão 3, 15 páginas. Perfis de consumidores, redes-tipo e sensibilidades de horário e duração da resposta.
 
-Os três documentos de 2026 estão disponíveis em PDF na pasta [publications](./publications/README.md).
+**2026 · Medição inteligente, CP 01/2026**
+
+[1ª fase](./publications/CP01-2026_Fase-1_Felipe_Figueiro.pdf) · [2ª fase](./publications/CP01-2026_Fase-2_Felipe_Figueiro.pdf) · [Síntese do estudo](./publications/CP01-2026_Medicao_Inteligente_BT.pdf). Consulte as [referências da consulta de medição](./smart-metering/evidence.pt-BR.md), com os números do SEI, dispositivos do PRODIST e a distinção entre menções e avaliações.
+
+[Acervo de publicações](./publications/README.md)
 
 ## Bases de dados e documentos
 

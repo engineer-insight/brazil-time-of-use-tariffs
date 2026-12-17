@@ -1,6 +1,6 @@
 # ![Tarifas horárias, flexibilidade e redes de distribuição | Felipe Figueiró](./assets/header-pt.svg)
 
-**Português** | [English](./README.md) | [Publicações](./publications/README.md) | [Metodologia](./methodology.pt-BR.md) | [Participação regulatória](./regulatory-record.pt-BR.md) | [Fontes](./sources.md) | [Como citar](./CITATION.md)
+**Português** | [English](./README.md) | [Medição inteligente](./smart-metering/README.pt-BR.md) | [Publicações](./publications/README.md) | [Metodologia](./methodology.pt-BR.md) | [Participação regulatória](./regulatory-record.pt-BR.md) | [Fontes](./sources.md) | [Como citar](./CITATION.md)
 
 Simulei a mudança para a Tarifa Branca em dois perfis comerciais com o mesmo consumo de **12 mil kWh por ano**. Sem mudar a rotina, um economizaria **R$ 744** por ano. O outro pagaria **R$ 864 a mais**. A diferença vem de como cada estabelecimento distribui o consumo ao longo do dia e da semana. [Nota Técnica I, p. 4](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
@@ -29,6 +29,12 @@ Na [Nota Técnica II, pp. 6–7](./publications/2026-12-09_Nota_Tecnica_II_Rev3.
 Para programar a recarga de veículos ou baterias, interessa saber quantos equipamentos vão ligar ao mesmo tempo. Verificar uma sobrecarga exige conhecer a demanda e os limites dos equipamentos do circuito real.
 
 [Metodologia, premissas e limites](./methodology.pt-BR.md)
+
+## Medição inteligente | CP 01/2026
+
+Na comparação tarifária, o que acontece se o consumo total estiver correto, mas faltar o horário de parte das leituras? Em um exemplo com 300 kWh por mês, **5 kWh sem horário identificado** bastam para mudar a recomendação. Na CP 01/2026, propus indicar a qualidade das leituras e preservar o histórico na troca de componentes.
+
+[Síntese em PDF](./publications/CP01-2026_Medicao_Inteligente_BT.pdf) | [Estudo e simulação](./smart-metering/README.pt-BR.md) | [Duas fases da consulta](./smart-metering/evidence.pt-BR.md) | [14 avaliações da ANEEL](./smart-metering/rac.pt-BR.md)
 
 ## Participação regulatória | CP 46/2025
 

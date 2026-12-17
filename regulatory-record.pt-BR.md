@@ -6,6 +6,8 @@
 
 Quanto o consumidor teria pago na tarifa horária se tivesse mantido a rotina? Na [p. 14 da contribuição de 8 de março de 2026](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), propus usar o consumo medido de cada unidade para comparar as duas tarifas durante três ciclos. A comparação mostraria se houve economia, neutralidade ou sobrecusto e se o resultado se repetiu ao longo dos meses.
 
+Para comparar ofertas, preciso saber também quando ocorreu cada consumo. O [estudo sobre medição inteligente](./smart-metering/README.pt-BR.md) testa o efeito de intervalos sem horário e reúne minhas contribuições à CP 01/2026.
+
 ## Onde a ANEEL cita a contribuição
 
 A equipe técnica da ANEEL assinou a Nota Técnica Conjunta nº 14/2026-STR-STD em 9 de novembro de 2026 (SEI 0497204). Os links abrem a cópia do documento disponibilizada pelo Canal Solar.

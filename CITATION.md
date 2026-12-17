@@ -22,6 +22,14 @@ Figueiró, F. (2026, 9 de dezembro). *Hora Certa e participação da baixa tens�
 
 Para citar resultados específicos das notas de 2026, consulte a versão integral correspondente. Este repositório mantém o histórico de pesquisas e os links às referências.
 
+**CP ANEEL 01/2026 · Medição inteligente · Processo 48500.902339/2024-11**
+
+Figueiró, F. (2026). *Funcionalidades mínimas dos medidores inteligentes na baixa tensão*. [Contribuição técnica individual, fase 1](./publications/CP01-2026_Fase-1_Felipe_Figueiro.pdf), 12 p.
+
+Figueiró, F. (2026). *Requisitos mínimos dos sistemas de medição inteligentes utilizados no faturamento de unidades consumidoras do grupo B*. [Contribuição técnica individual, fase 2](./publications/CP01-2026_Fase-2_Felipe_Figueiro.pdf), 13 p.
+
+Figueiró, F. (2026). *Medição inteligente na baixa tensão. Do perfil de consumo a novos produtos*. [Síntese ilustrada](./publications/CP01-2026_Medicao_Inteligente_BT.pdf), 8 p.
+
 ## Repositório | Research index
 
 Figueiró, F. (s.d./n.d.). *Time-of-use tariffs, demand flexibility and distribution networks in Brazil* [Índice de pesquisa / Research index]. GitHub. https://github.com/engineer-insight/brazil-time-of-use-tariffs
