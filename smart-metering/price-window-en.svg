@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">Monthly difference from the flat rate</title><desc id="desc">Monthly use of 300 kWh. Break-even at 100 kWh in the high-price window.</desc>
+<rect width="1080" height="470" fill="#faf9fc"/>
+<text x="36" y="55" fill="#35204f" font-size="34" text-anchor="start" font-weight="700">Monthly difference from the flat rate</text>
+<text x="36" y="99" fill="#62596e" font-size="23" text-anchor="start" font-weight="450">300 kWh/month  ·  Illustrative prices</text>
+<text x="36" y="157" fill="#62596e" font-size="21" text-anchor="start" font-weight="450">Use from 6 pm to midnight</text>
+<text x="585" y="157" fill="#51435f" font-size="21" text-anchor="middle" font-weight="450">BRL 0</text>
+<path d="M585 170V444" stroke="#745e8e" stroke-width="2"/>
+<text x="36" y="211" fill="#241833" font-size="23" text-anchor="start" font-weight="700">A</text>
+<text x="145" y="211" fill="#241833" font-size="23" text-anchor="start" font-weight="450">60 kWh</text>
+<rect x="437.4" y="188" width="147.60000000000002" height="30" fill="#086760"/>
+<text x="423.4" y="211" fill="#086760" font-size="23" text-anchor="end" font-weight="700">−BRL 36.00</text>
+<text x="36" y="280" fill="#241833" font-size="23" text-anchor="start" font-weight="700">B</text>
+<text x="145" y="280" fill="#241833" font-size="23" text-anchor="start" font-weight="450">165 kWh</text>
+<rect x="585" y="257" width="239.85000000000002" height="30" fill="#602a90"/>
+<text x="838.85" y="280" fill="#602a90" font-size="23" text-anchor="start" font-weight="700">+BRL 58.50</text>
+<text x="36" y="349" fill="#241833" font-size="23" text-anchor="start" font-weight="700">B − 40</text>
+<text x="145" y="349" fill="#241833" font-size="23" text-anchor="start" font-weight="450">125 kWh</text>
+<rect x="585" y="326" width="92.25" height="30" fill="#602a90"/>
+<text x="691.25" y="349" fill="#602a90" font-size="23" text-anchor="start" font-weight="700">+BRL 22.50</text>
+<text x="36" y="418" fill="#241833" font-size="23" text-anchor="start" font-weight="700">B − 65</text>
+<text x="145" y="418" fill="#241833" font-size="23" text-anchor="start" font-weight="450">100 kWh</text>
+<rect x="585.0" y="395" width="0.0" height="30" fill="#43374d"/>
+<text x="599.0" y="418" fill="#43374d" font-size="23" text-anchor="start" font-weight="700">BRL 0.00</text>
+<circle cx="585" cy="410" r="6" fill="#43374d"/>
+</svg>

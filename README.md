@@ -1,6 +1,6 @@
 # ![Time-of-use tariffs, demand flexibility and distribution networks in Brazil | Felipe Figueiró](./assets/header-en.svg)
 
-[Português](./README.pt-BR.md) | **English** | [Publications](./publications/README.md) | [Methodology](./methodology.md) | [Regulatory record](./regulatory-record.md) | [Sources](./sources.md) | [Citation guide](./CITATION.md)
+[Português](./README.pt-BR.md) | **English** | [Smart metering](./smart-metering/README.md) | [Publications](./publications/README.md) | [Methodology](./methodology.md) | [Regulatory record](./regulatory-record.md) | [Sources](./sources.md) | [Citation guide](./CITATION.md)
 
 I modelled a switch to Brazil’s time-of-use *Tarifa Branca* (White Tariff) for two commercial load profiles, each using **12,000 kWh a year**. With the original schedules, one business would save **BRL 744** a year and the other would pay **BRL 864 more**. The [simulation in Technical Note I, p. 4](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) traces the difference to when each business uses electricity over the day and across the week.
 
@@ -29,6 +29,12 @@ In [Technical Note II, pp. 6–7](./publications/2026-12-09_Nota_Tecnica_II_Rev3
 When scheduling electric vehicle or battery charging, it matters how many devices start at once. Determining whether a particular circuit would overload requires local demand measurements and equipment ratings.
 
 [Methods, assumptions and limitations](./methodology.md)
+
+## Smart metering | Consultation 01/2026
+
+Can a correct monthly total hide enough uncertainty to change the tariff recommendation? In one 300 kWh example, just **5 kWh with missing timestamps** can change the answer. I proposed flagging reading quality and retaining billing records when metering components change.
+
+[Illustrated brief](./publications/CP01-2026_Medicao_Inteligente_BT.pdf) | [Study and example](./smart-metering/README.md) | [Two submissions](./smart-metering/evidence.md) | [14 assessment entries](./smart-metering/rac.md)
 
 ## Regulatory participation | Public Consultation 46/2025
 

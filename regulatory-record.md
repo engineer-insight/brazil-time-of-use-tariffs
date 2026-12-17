@@ -6,6 +6,8 @@
 
 How much would a customer have paid under time-of-use pricing without changing their routine? On [page 14 of my submission dated 8 March 2026](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), I proposed using each customer’s metered consumption to compare both tariffs over three billing cycles. The comparison would show whether the switch would lower the bill, leave it unchanged or raise it, and whether the pattern held from month to month.
 
+Comparing offers requires knowing when electricity was used. My [smart metering study](./smart-metering/README.md) tests what happens when some readings lack timestamps and covers my submissions to Consultation 01/2026.
+
 ## Where ANEEL cites the submission
 
 The technical staff of ANEEL, Brazil’s electricity regulator, signed Joint Technical Note 14/2026-STR-STD on 9 November 2026 (SEI 0497204). The links open a copy of the document hosted by Canal Solar.
