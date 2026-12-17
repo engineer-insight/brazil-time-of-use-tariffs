@@ -1,12 +1,32 @@
-# Participação regulatória | Tarifa Hora Certa
+[![Tarifa Hora Certa na baixa tensão. Como comparar tarifas na própria fatura. Felipe Figueiró, CP ANEEL 46/2025.](./assets/cp46-pt.png)](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
-**Felipe Figueiró · CP ANEEL nº 46/2025 · Processo 48500.034060/2025-88**
+**[Ler a contribuição de 20 páginas](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)** | [Oito propostas](./consultation-cp46-2025.pt-BR.md) | [Medição inteligente](./smart-metering/README.pt-BR.md) | [Tarifas horárias](./README.pt-BR.md) | [English](./regulatory-record.md)
 
-[Pesquisa](./README.pt-BR.md) | [English](./regulatory-record.md) | [Contribuição integral](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | [Síntese das propostas](./consultation-cp46-2025.pt-BR.md) | [Fontes](./sources.md)
+## A conta pode cair sem mudar o horário de consumo?
 
-Quanto o consumidor teria pago na tarifa horária se tivesse mantido a rotina? Na [p. 14 da contribuição de 8 de março de 2026](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), propus usar o consumo medido de cada unidade para comparar as duas tarifas durante três ciclos. A comparação mostraria se houve economia, neutralidade ou sobrecusto e se o resultado se repetiu ao longo dos meses.
+Na simulação que apresentei à ANEEL, apliquei três tarifas à mesma curva de consumo residencial de **1.522,6 kWh por mês**. Em relação à tarifa convencional, o consumidor pagaria **R$ 37,17 a mais** na Tarifa Branca e **R$ 157,10 a menos** no piloto da Energisa.
 
-Para comparar ofertas, preciso saber também quando ocorreu cada consumo. O [estudo sobre medição inteligente](./smart-metering/README.pt-BR.md) testa o efeito de intervalos sem horário e reúne minhas contribuições à CP 01/2026.
+![Simulação mensal. Convencional, R$ 1.135,50. Branca, R$ 1.172,67. Piloto Hora Certa da Energisa, R$ 978,40.](./figures/cp46-comparison-pt.svg)
+
+[Contribuição à CP 46/2025, tabela 2, p. 11](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf#page=11) · A simulação de março usa os preços do piloto da Energisa Sul-Sudeste. Os valores não estimam o efeito das regras aprovadas em dezembro.
+
+Nesse exemplo, a conta cairia R$ 157,10 mesmo sem retirar um único kWh da ponta. Para avaliar o benefício para a rede, a distribuidora precisa verificar se a demanda caiu no horário de pico do circuito.
+
+## O que propus para a fatura
+
+Na [página 14 da contribuição](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf#page=14), propus que a distribuidora mostrasse a cada consumidor se ele teria economizado, pago o mesmo ou gasto mais, e se o resultado se repetiu nos três ciclos de comparação.
+
+A [Nota Técnica Conjunta nº 14/2026, § 203](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) cita essa proposta. No § 204, a equipe recomenda adaptar a mensagem da fatura ao perfil da unidade. A comparação individual aparece no **registro 550**, classificado como aceito.
+
+### Como a medição afeta essa escolha
+
+Mesmo quando o total mensal está correto, o horário de algumas leituras pode decidir qual tarifa custa menos. No [estudo sobre medição inteligente, CP 01/2026](./smart-metering/README.pt-BR.md), mostro um caso em que **5 kWh sem horário identificado** podem inverter a recomendação.
+
+## Decisão da ANEEL
+
+Em **11 de dezembro de 2026**, a Diretoria aprovou a ampliação da tarifa horária. Para o enquadramento por consumo, a distribuidora deve notificar o cliente e mostrar, durante pelo menos três ciclos, quanto ele pagaria. O período informativo já constava da proposta em discussão. Minha sugestão tratou de como interpretar e comunicar o resultado individual.
+
+[Decisão e cronograma da ANEEL](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) · [Voto da relatora](https://www2.aneel.gov.br/aplicacoes/noticias_area/arquivos/6rpe2026-item01-48500.034060-2025-88.pdf) · [Publicações e versões](./publications/README.md)
 
 ## Onde a ANEEL cita a contribuição
 
@@ -38,8 +58,4 @@ O Relatório de Análise das Contribuições (RAC) distribuiu minha contribuiç�
 
 **Fonte da tabela** · [Pesquisa pública da ANEEL](https://www.gov.br/aneel/pt-br/canais_atendimento/processo-eletronico/pesquisa-publica) · Processo `48500.034060/2025-88` · Arquivo `CP046_RAC_vSEI.xlsx`, aba `RAC`, linhas 547–556. As colunas A e B identificam o registro e o autor. As colunas H, J e K trazem o tema, a classificação e a justificativa.
 
-## Decisão da ANEEL
-
-Em **11 de dezembro de 2026**, a Diretoria aprovou a ampliação da tarifa horária. Para o enquadramento por consumo, a distribuidora deve notificar o cliente e mostrar, durante pelo menos três ciclos, quanto ele pagaria. O período informativo já constava da proposta em discussão. A contribuição detalhou como interpretar a comparação e explicar o resultado a cada consumidor.
-
-[Decisão e cronograma da ANEEL](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) · [Voto da relatora](https://www2.aneel.gov.br/aplicacoes/noticias_area/arquivos/6rpe2026-item01-48500.034060-2025-88.pdf) · [Publicações e versões](./publications/README.md)
+[Fontes e documentos](./sources.md)

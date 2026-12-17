@@ -1,6 +1,6 @@
 # ![Time-of-use tariffs, demand flexibility and distribution networks in Brazil | Felipe Figueiró](./assets/header-en.svg)
 
-[Português](./README.pt-BR.md) | **English** | [Smart metering](./smart-metering/README.md) | [Publications](./publications/README.md) | [Methodology](./methodology.md) | [Regulatory record](./regulatory-record.md) | [Sources](./sources.md) | [Citation guide](./CITATION.md)
+[Português](./README.pt-BR.md) | **English** | [Consultation 46/2025](./regulatory-record.md) | [Smart metering](./smart-metering/README.md) | [Publications](./publications/README.md) | [Methodology](./methodology.md) | [Sources](./sources.md) | [Citation guide](./CITATION.md)
 
 I modelled a switch to Brazil’s time-of-use *Tarifa Branca* (White Tariff) for two commercial load profiles, each using **12,000 kWh a year**. With the original schedules, one business would save **BRL 744** a year and the other would pay **BRL 864 more**. The [simulation in Technical Note I, p. 4](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) traces the difference to when each business uses electricity over the day and across the week.
 
@@ -36,13 +36,13 @@ Can a correct monthly total hide enough uncertainty to change the tariff recomme
 
 [Illustrated brief](./publications/CP01-2026_Medicao_Inteligente_BT.pdf) | [Study and example](./smart-metering/README.md) | [Two submissions](./smart-metering/evidence.md) | [14 assessment entries](./smart-metering/rac.md)
 
-## Regulatory participation | Public Consultation 46/2025
+## Tarifa Hora Certa | Consultation 46/2025
 
 In my [submission to Brazil’s electricity regulator, ANEEL, p. 14](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), I proposed using each customer’s metered consumption to show whether switching tariffs would lower their bill, leave it unchanged or increase it.
 
 [Joint Technical Note 14/2026, p. 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) quotes my proposal in paragraph 203. Paragraph 204 refers back to the customer profile when describing the messages to include on printed bills. ANEEL classified five entries from my submission as accepted and five as partially accepted.
 
-[Assessment of all ten entries and references](./regulatory-record.md) · [Submission summary](./consultation-cp46-2025.md)
+[Simulation and ANEEL’s assessment of all ten entries](./regulatory-record.md) · [Submission summary](./consultation-cp46-2025.md)
 
 ## Tarifa Hora Certa | Decision of 11 December 2026
 

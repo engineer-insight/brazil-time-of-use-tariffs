@@ -1,6 +1,6 @@
 # ![Tarifas horárias, flexibilidade e redes de distribuição | Felipe Figueiró](./assets/header-pt.svg)
 
-**Português** | [English](./README.md) | [Medição inteligente](./smart-metering/README.pt-BR.md) | [Publicações](./publications/README.md) | [Metodologia](./methodology.pt-BR.md) | [Participação regulatória](./regulatory-record.pt-BR.md) | [Fontes](./sources.md) | [Como citar](./CITATION.md)
+**Português** | [English](./README.md) | [CP 46/2025](./regulatory-record.pt-BR.md) | [Medição inteligente](./smart-metering/README.pt-BR.md) | [Publicações](./publications/README.md) | [Metodologia](./methodology.pt-BR.md) | [Fontes](./sources.md) | [Como citar](./CITATION.md)
 
 Simulei a mudança para a Tarifa Branca em dois perfis comerciais com o mesmo consumo de **12 mil kWh por ano**. Sem mudar a rotina, um economizaria **R$ 744** por ano. O outro pagaria **R$ 864 a mais**. A diferença vem de como cada estabelecimento distribui o consumo ao longo do dia e da semana. [Nota Técnica I, p. 4](./publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
@@ -36,13 +36,13 @@ Na comparação tarifária, o que acontece se o consumo total estiver correto, m
 
 [Síntese em PDF](./publications/CP01-2026_Medicao_Inteligente_BT.pdf) | [Estudo e simulação](./smart-metering/README.pt-BR.md) | [Duas fases da consulta](./smart-metering/evidence.pt-BR.md) | [14 avaliações da ANEEL](./smart-metering/rac.pt-BR.md)
 
-## Participação regulatória | CP 46/2025
+## Tarifa Hora Certa | CP 46/2025
 
 Na [contribuição à ANEEL, p. 14](./publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), propus que o consumidor pudesse verificar, com base no próprio consumo medido, se a mudança de tarifa traria economia, manteria o custo ou encareceria a conta.
 
 A [Nota Técnica Conjunta nº 14/2026, p. 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) cita minha proposta no § 203. No § 204, a equipe técnica retoma o perfil de consumo ao orientar as mensagens na fatura impressa. No relatório de análise da consulta, a ANEEL classificou cinco registros da minha contribuição como aceitos e cinco como parcialmente aceitos.
 
-[Análise dos dez registros e referências](./regulatory-record.pt-BR.md) · [Propostas apresentadas](./consultation-cp46-2025.pt-BR.md)
+[Simulação e análise dos dez registros da ANEEL](./regulatory-record.pt-BR.md) · [Propostas apresentadas](./consultation-cp46-2025.pt-BR.md)
 
 ## Tarifa Hora Certa | Decisão de 11 de dezembro de 2026
 
