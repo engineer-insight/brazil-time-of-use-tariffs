@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="375" viewBox="0 0 1080 375" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">Custo mensal para a mesma curva de consumo</title>
+<desc id="desc">Mesmos horários, três tarifas. A diferença é relativa à Convencional.</desc>
+<rect width="1080" height="375" rx="16" fill="#F8F6FB"/>
+<text x="34" y="53" font-size="34" font-weight="700" text-anchor="start" fill="#35204F">Custo mensal para a mesma curva de consumo</text>
+<text x="35" y="103" font-size="24" font-weight="500" text-anchor="start" fill="#635675">Modalidade</text>
+<text x="806" y="103" font-size="24" font-weight="500" text-anchor="end" fill="#635675">Custo mensal</text>
+<text x="1043" y="103" font-size="24" font-weight="500" text-anchor="end" fill="#635675">Diferença</text>
+<text x="35" y="157" font-size="28" font-weight="600" text-anchor="start" fill="#34244B">Convencional</text>
+<rect x="277" y="135" width="303" height="24" rx="5" fill="#E8E3F0"/>
+<rect x="277" y="135" width="286.71" height="24" rx="5" fill="#9385ac"/>
+<text x="806" y="157" font-size="28" font-weight="500" text-anchor="end" fill="#34244B">R$ 1.135,50</text>
+<text x="1043" y="157" font-size="26" font-weight="500" text-anchor="end" fill="#615377">Referência</text>
+<text x="35" y="221" font-size="28" font-weight="600" text-anchor="start" fill="#34244B">Tarifa Branca</text>
+<rect x="277" y="199" width="303" height="24" rx="5" fill="#E8E3F0"/>
+<rect x="277" y="199" width="296.10" height="24" rx="5" fill="#6D41A5"/>
+<text x="806" y="221" font-size="28" font-weight="500" text-anchor="end" fill="#34244B">R$ 1.172,67</text>
+<text x="1043" y="221" font-size="29" font-weight="700" text-anchor="end" fill="#582c8a">+ R$ 37,17</text>
+<text x="35" y="285" font-size="28" font-weight="600" text-anchor="start" fill="#34244B">Hora Certa¹</text>
+<rect x="277" y="263" width="303" height="24" rx="5" fill="#E8E3F0"/>
+<rect x="277" y="263" width="247.05" height="24" rx="5" fill="#148074"/>
+<text x="806" y="285" font-size="28" font-weight="500" text-anchor="end" fill="#34244B">R$ 978,40</text>
+<text x="1043" y="285" font-size="29" font-weight="700" text-anchor="end" fill="#08695d">− R$ 157,10</text>
+<path d="M35 311H1044" stroke="#D8CFE7" stroke-width="1.5"/>
+<text x="35" y="351" font-size="23" font-weight="500" text-anchor="start" fill="#635675">¹ Piloto da Energisa Sul-Sudeste · Simulação residencial de março de 2026</text>
+</svg>
